@@ -1,0 +1,2 @@
+id,time_utc,mode,status,market,side,entry,stop,target,size_usd,leverage,margin_usd,risk_usd,expires_utc,rule_fired,sources
+1,2026-12-23T11:49:56Z,practice,pending,BTC perp,short,46600,48900,42000,405.22,3,135.07,20,2026-12-25T12:00:00Z,break below 12-23 low 46671 with price under SMA50 and SMA200,levels: SEEN Yahoo BTC-USD spot 2026-12-23 11:49 UTC; risk and leverage: FROM RULES; account 1000 USD: example; entry/stop/target/expiry: GUESS
