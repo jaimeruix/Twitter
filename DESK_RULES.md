@@ -6,7 +6,7 @@ Basadas en [checklists/risk-rules.md](checklists/risk-rules.md). Los números lo
 
 - Mercado: perpetuos. Las memecoins no se operan.
 - Modo: **solo investigación y práctica**. Sin órdenes reales.
-- Modo automático: **desactivado**.
+- Modo automático: **solo con dinero ficticio**, en el motor de `engine/`. Con dinero real, desactivado.
 - Plataforma: sin decidir.
 
 ## Por operación

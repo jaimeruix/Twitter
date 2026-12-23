@@ -1,0 +1,30 @@
+{
+ "start": 1797984000,
+ "next": 1797984000,
+ "accounts": {
+  "motor": {
+   "cash": 1000,
+   "peak": 1000,
+   "pos": {},
+   "blocked": {},
+   "streak": 0,
+   "half": 0,
+   "halted": false,
+   "fees": 0.0,
+   "curve": [],
+   "trades": []
+  },
+  "canal": {
+   "cash": 1000,
+   "peak": 1000,
+   "pos": {},
+   "blocked": {},
+   "streak": 0,
+   "half": 0,
+   "halted": false,
+   "fees": 0.0,
+   "curve": [],
+   "trades": []
+  }
+ }
+}

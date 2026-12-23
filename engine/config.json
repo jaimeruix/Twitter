@@ -1,0 +1,12 @@
+{
+  "mode": "paper",
+  "start_equity": 1000,
+  "crypto": ["BTC","ETH","BNB","XRP","SOL","ADA","DOGE","TRX","AVAX","LINK","DOT","LTC","BCH","UNI","ATOM","ETC","XLM","FIL","NEAR","APT","ARB","OP","INJ","AAVE","ALGO","VET","ICP","HBAR","SUI","SEI","TIA","RUNE","GRT","SAND","MANA","AXS","CRV","LDO","ENJ","ZEC","DASH","THETA","XTZ","NEO","IOTA"],
+  "stocks": ["SPY","QQQ","AAPL","MSFT","NVDA","AMZN","GOOGL","META","TSLA","AMD","NFLX","INTC","ORCL","CRM","ADBE","CSCO","QCOM","AVGO","JPM","BAC","GS","V","MA","KO","PEP","MCD","WMT","COST","DIS","NKE","XOM","CVX","JNJ","PFE","UNH","LLY","BA","CAT","GE","T"],
+  "weights": {"flow": 1, "momentum": 1, "volatility": 1, "whales": 1},
+  "enter": 0.35,
+  "risk": {"per_trade": 0.02, "stop_atr": 3, "max_leverage": 3, "max_exposure": 3, "max_positions": 3, "daily_loss": 0.04, "streak": 4, "halt_drawdown": 0.20},
+  "costs": {"crypto_side": 0.001, "stock_side": 0.0005, "long_funding_day": 0.0003},
+  "arbitrage": {"coins": ["BTC","ETH","SOL","XRP","ADA","DOGE","LTC","LINK"], "taker_fee_estimate": {"binance": 0.001, "coinbase": 0.006, "kraken": 0.004}},
+  "big_trade_usd": 100000
+}
