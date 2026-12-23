@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "dexpaprika": {
+      "command": "npx",
+      "args": ["-y", "dexpaprika-mcp@latest"]
+    },
+    "web3-research-mcp": {
+      "command": "npx",
+      "args": ["-y", "web3-research-mcp@latest"]
+    },
+    "tradingmcp": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/atilaahmettaner/tradingmcp", "tradingmcp"]
+    }
+  }
+}

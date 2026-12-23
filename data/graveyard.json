@@ -1,0 +1,325 @@
+{
+ "checked": "2026-12-21",
+ "entries": [
+  {
+   "repo": "Polymarket/agents",
+   "url": "https://github.com/Polymarket/agents",
+   "kind": "dead",
+   "why": "Archived by Polymarket. Last code push in November 2024.",
+   "stars": 3820,
+   "pushed": "2024-11-05",
+   "archived": true,
+   "checked": "2026-12-21"
+  },
+  {
+   "repo": "Polymarket/py-clob-client",
+   "url": "https://github.com/Polymarket/py-clob-client",
+   "kind": "dead",
+   "why": "Archived. Check Polymarket's docs for the current client before you build on it.",
+   "stars": 1228,
+   "pushed": "2026-05-25",
+   "archived": true,
+   "checked": "2026-12-21"
+  },
+  {
+   "repo": "deepentropy/tvscreener",
+   "url": "https://github.com/deepentropy/tvscreener",
+   "kind": "dead",
+   "why": "Discontinued after a legal notice from TradingView. The repo now holds only that notice.",
+   "stars": 7,
+   "pushed": "2026-12-02",
+   "archived": false,
+   "checked": "2026-12-21"
+  },
+  {
+   "repo": "Niceck/hhxg-top-hhxg-python",
+   "url": "https://github.com/Niceck/hhxg-top-hhxg-python",
+   "kind": "dead",
+   "why": "Archived; the free data it wrapped went offline on 2026-11-08 and moved behind a paid plan.",
+   "stars": 77,
+   "pushed": "2026-11-08",
+   "archived": true,
+   "checked": "2026-12-21"
+  },
+  {
+   "repo": "Polymarket/rs-clob-client",
+   "url": "https://github.com/Polymarket/rs-clob-client",
+   "kind": "dead",
+   "why": "Archived",
+   "stars": 677,
+   "pushed": "2026-05-11",
+   "archived": true,
+   "checked": "2026-12-21"
+  },
+  {
+   "repo": "goat-sdk/goat",
+   "url": "https://github.com/goat-sdk/goat",
+   "kind": "dead",
+   "why": "Archived, read-only snapshot",
+   "stars": 1016,
+   "pushed": "2026-07-02",
+   "archived": false,
+   "checked": "2026-12-21"
+  },
+  {
+   "repo": "hummingbot/mcp",
+   "url": "https://github.com/hummingbot/mcp",
+   "kind": "dead",
+   "why": "Archived",
+   "stars": 58,
+   "pushed": "2026-03-23",
+   "archived": true,
+   "checked": "2026-12-21"
+  },
+  {
+   "repo": "Grok Bot: Mangrove",
+   "url": "https://x.ai/bot/VOfh5y4jlFGbZQMxbGsyh",
+   "kind": "dead",
+   "why": "Removed by its author on x.ai after Dec 10: the bot link now returns 404.",
+   "stars": null,
+   "pushed": null,
+   "archived": null,
+   "checked": "2026-12-21"
+  },
+  {
+   "repo": "Grok Bot: Breaker · Breaking News Watch",
+   "url": "https://x.ai/bot/Cah1qfdUdy6OWxtE1yNol",
+   "kind": "dead",
+   "why": "Removed on x.ai: the bot link returns 404 on 2026-12-13.",
+   "stars": null,
+   "pushed": null,
+   "archived": null,
+   "checked": "2026-12-21"
+  },
+  {
+   "repo": "Grok Bot: Wheel",
+   "url": "https://x.ai/bot/gYGBJfA00h9gX1NzTpjx6",
+   "kind": "dead",
+   "why": "Removed on x.ai: the bot link returns 404 on 2026-12-13.",
+   "stars": null,
+   "pushed": null,
+   "archived": null,
+   "checked": "2026-12-21"
+  },
+  {
+   "repo": "Grok Bot: Crypto Briefing",
+   "url": "https://x.ai/bot/C8Y1l3d8fZ_9xvqnT_aXT",
+   "kind": "dead",
+   "why": "Removed on x.ai: the bot link returns 404 on 2026-12-14.",
+   "stars": null,
+   "pushed": null,
+   "archived": null,
+   "checked": "2026-12-21"
+  },
+  {
+   "repo": "Grok Bot: News Bot",
+   "url": "https://x.ai/bot/q4oVF0beUcMxwVZzHz_Nl",
+   "kind": "dead",
+   "why": "Removed on x.ai: the bot link returns 404 on 2026-12-15.",
+   "stars": null,
+   "pushed": null,
+   "archived": null,
+   "checked": "2026-12-21"
+  },
+  {
+   "repo": "Grok Bot: VIX WATCH",
+   "url": "https://x.ai/bot/ELNQ32lZZIUcQlzu6rK_0",
+   "kind": "dead",
+   "why": "Removed on x.ai: the bot link returns 404 on 2026-12-16.",
+   "stars": null,
+   "pushed": null,
+   "archived": null,
+   "checked": "2026-12-21"
+  },
+  {
+   "repo": "Grok Bot: Stock Trade CEO",
+   "url": "https://x.ai/bot/4w7wMCk0e_ZPRrFZc_cpm",
+   "kind": "dead",
+   "why": "Removed on x.ai: the bot link returns 404 on 2026-12-16.",
+   "stars": null,
+   "pushed": null,
+   "archived": null,
+   "checked": "2026-12-21"
+  },
+  {
+   "repo": "Grok Bot: Stock Lilo Strategy",
+   "url": "https://x.ai/bot/E3h1YsfGofjdYbHLPXjY1",
+   "kind": "dead",
+   "why": "Removed on x.ai: the bot link returns 404 on 2026-12-17.",
+   "stars": null,
+   "pushed": null,
+   "archived": null,
+   "checked": "2026-12-21"
+  },
+  {
+   "repo": "phantom/blocklist",
+   "url": "https://github.com/phantom/blocklist",
+   "kind": "dead",
+   "why": "The repo is gone: GitHub returns 404.",
+   "stars": null,
+   "pushed": null,
+   "archived": false,
+   "checked": "2026-12-21"
+  },
+  {
+   "repo": "Grok Bot: Livermore",
+   "url": "https://x.ai/bot/CB02Bgg8ZEI1fT9H2GJtM",
+   "kind": "dead",
+   "why": "Removed on x.ai: the bot link returns 404 on 2026-12-21.",
+   "stars": null,
+   "pushed": null,
+   "archived": null,
+   "checked": "2026-12-21"
+  },
+  {
+   "repo": "Grok Bot: PTJ Playbook",
+   "url": "https://x.ai/bot/wEnNQIjLgh0PzSB8Od8ym",
+   "kind": "dead",
+   "why": "Removed on x.ai: the bot link returns 404 on 2026-12-21.",
+   "stars": null,
+   "pushed": null,
+   "archived": null,
+   "checked": "2026-12-21"
+  },
+  {
+   "repo": "Grok Bot: Charlie Munger",
+   "url": "https://x.ai/bot/gsMvBGnKZFIjRU4bCsLR2",
+   "kind": "dead",
+   "why": "Removed on x.ai: the bot link returns 404 on 2026-12-21.",
+   "stars": null,
+   "pushed": null,
+   "archived": null,
+   "checked": "2026-12-21"
+  },
+  {
+   "repo": "OpenBB-finance/OpenBB",
+   "url": "https://github.com/OpenBB-finance/OpenBB",
+   "kind": "flag",
+   "why": "The old URL now redirects to a different org (openbq-org). We do not link it until that is explained.",
+   "stars": 76271,
+   "pushed": "2026-11-29",
+   "archived": false,
+   "checked": "2026-12-21"
+  },
+  {
+   "repo": "mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen",
+   "url": "https://github.com/mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen",
+   "kind": "flag",
+   "why": "Volume booster: fake activity to lure buyers. That is wash trading, not a tool.",
+   "stars": 176,
+   "pushed": "2026-12-11",
+   "archived": false,
+   "checked": "2026-12-21"
+  },
+  {
+   "repo": "gpt-trade-bot/chatgpt-trading-agent",
+   "url": "https://github.com/gpt-trade-bot/chatgpt-trading-agent",
+   "kind": "flag",
+   "why": "Description is a keyword list naming every AI brand at once. Classic search bait.",
+   "stars": 26,
+   "pushed": "2026-12-04",
+   "archived": false,
+   "checked": "2026-12-21"
+  },
+  {
+   "repo": "Rudiwahrudi/pump-fun-volume-bump-bot-debelen",
+   "url": "https://github.com/Rudiwahrudi/pump-fun-volume-bump-bot-debelen",
+   "kind": "flag",
+   "why": "Volume bump bot (wash trading), 173 stars, 0 forks, created 2026-11-27",
+   "stars": 173,
+   "pushed": "2026-12-11",
+   "archived": false,
+   "checked": "2026-12-21"
+  },
+  {
+   "repo": "iyasminaktar64-a11y/pump-fun-volume-bump-bot-2026",
+   "url": "https://github.com/iyasminaktar64-a11y/pump-fun-volume-bump-bot-2026",
+   "kind": "flag",
+   "why": "Volume bump bot, 109 stars, 0 forks, created 2026-12-09",
+   "stars": 109,
+   "pushed": "2026-12-11",
+   "archived": false,
+   "checked": "2026-12-21"
+  },
+  {
+   "repo": "taarunyadav/pump-fun-volume-bump-bot-fakaven",
+   "url": "https://github.com/taarunyadav/pump-fun-volume-bump-bot-fakaven",
+   "kind": "flag",
+   "why": "Volume bump bot, 109 stars, 0 forks, created 2026-12-09",
+   "stars": 109,
+   "pushed": "2026-12-11",
+   "archived": false,
+   "checked": "2026-12-21"
+  },
+  {
+   "repo": "samrasmail681-sys/solana-pump-fun-sniper-bot",
+   "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot",
+   "kind": "flag",
+   "why": "Sniper spam, 164 stars, 0 forks, created 2026-11-26",
+   "stars": 164,
+   "pushed": "2026-12-11",
+   "archived": false,
+   "checked": "2026-12-21"
+  },
+  {
+   "repo": "ChainSoundStrike/PumpFun-Sniper-Windows",
+   "url": "https://github.com/ChainSoundStrike/PumpFun-Sniper-Windows",
+   "kind": "flag",
+   "why": "Prebuilt Windows sniper package, 81 stars 0 forks, typical wallet drainer delivery pattern",
+   "stars": 81,
+   "pushed": "2026-12-09",
+   "archived": false,
+   "checked": "2026-12-21"
+  },
+  {
+   "repo": "Semiwave03/hyperliquid-perp-market-maker-bot-detaron",
+   "url": "https://github.com/Semiwave03/hyperliquid-perp-market-maker-bot-detaron",
+   "kind": "flag",
+   "why": "108 stars, 0 forks, created 2026-12-09, SEO name",
+   "stars": 108,
+   "pushed": "2026-12-11",
+   "archived": false,
+   "checked": "2026-12-21"
+  },
+  {
+   "repo": "eduard3576/polymarket-perp-dex-hyperliquid-vault-market-maker-nolan",
+   "url": "https://github.com/eduard3576/polymarket-perp-dex-hyperliquid-vault-market-maker-nolan",
+   "kind": "flag",
+   "why": "107 stars, 0 forks, created 2026-12-09, keyword stuffed name",
+   "stars": 107,
+   "pushed": "2026-12-11",
+   "archived": false,
+   "checked": "2026-12-21"
+  },
+  {
+   "repo": "radioman/polymarket-arbitrage-trading-bot",
+   "url": "https://github.com/radioman/polymarket-arbitrage-trading-bot",
+   "kind": "flag",
+   "why": "Repo created 2016 and repurposed as a Polymarket bot in 2026: likely aged account reused for SEO",
+   "stars": 664,
+   "pushed": "2026-11-16",
+   "archived": false,
+   "checked": "2026-12-21"
+  },
+  {
+   "repo": "dexoryn-china/polymarket-copy-trading-bot",
+   "url": "https://github.com/dexoryn-china/polymarket-copy-trading-bot",
+   "kind": "flag",
+   "why": "Keyword stuffed SEO description",
+   "stars": 26,
+   "pushed": "2026-11-19",
+   "archived": false,
+   "checked": "2026-12-21"
+  },
+  {
+   "repo": "TickDB/tickdb-unified-realtime-marketdata-api",
+   "url": "https://github.com/TickDB/tickdb-unified-realtime-marketdata-api",
+   "kind": "flag",
+   "why": "966 stars vs 18 forks: star to fork ratio that does not add up, mostly an ad for a paid API",
+   "stars": 966,
+   "pushed": "2026-11-06",
+   "archived": false,
+   "checked": "2026-12-21"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Graveyard",
+ "type": "object",
+ "required": [
+  "checked",
+  "entries"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "checked": {
+   "type": "string",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "entries": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "repo",
+     "url",
+     "kind",
+     "why",
+     "stars",
+     "pushed",
+     "archived",
+     "checked"
+    ],
+    "properties": {
+     "repo": {
+      "type": "string"
+     },
+     "url": {
+      "type": "string",
+      "pattern": "^https://"
+     },
+     "kind": {
+      "enum": [
+       "dead",
+       "quiet",
+       "flag"
+      ]
+     },
+     "why": {
+      "type": "string",
+      "minLength": 5
+     },
+     "stars": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "pushed": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "archived": {
+      "type": [
+       "boolean",
+       "null"
+      ]
+     },
+     "checked": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+     }
+    }
+   }
+  }
+ }
+}

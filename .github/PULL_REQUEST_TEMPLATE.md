@@ -1,0 +1,3 @@
+- [ ] One entry per PR
+- [ ] Ran `python scripts/build.py` and `python -m pytest -q`
+- [ ] No long dashes, no profit claims

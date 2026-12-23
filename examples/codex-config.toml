@@ -1,0 +1,12 @@
+# Add to ~/.codex/config.toml
+[mcp_servers.dexpaprika]
+command = "npx"
+args = ["-y", "dexpaprika-mcp@latest"]
+
+[mcp_servers.web3-research-mcp]
+command = "npx"
+args = ["-y", "web3-research-mcp@latest"]
+
+[mcp_servers.tradingmcp]
+command = "uvx"
+args = ["--from", "git+https://github.com/atilaahmettaner/tradingmcp", "tradingmcp"]

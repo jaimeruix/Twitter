@@ -1,0 +1,109 @@
+{
+ "checked": "2026-12-11",
+ "sites": [
+  {
+   "id": "rugcheck",
+   "name": "RugCheck",
+   "url": "https://rugcheck.xyz",
+   "category": "safety",
+   "what": "Solana token risk report: mint and freeze authority, top holders, LP lock.",
+   "checked": "2026-12-11"
+  },
+  {
+   "id": "bubblemaps",
+   "name": "Bubblemaps",
+   "url": "https://bubblemaps.io",
+   "category": "safety",
+   "what": "See if the top holders are secretly the same wallet cluster.",
+   "checked": "2026-12-11"
+  },
+  {
+   "id": "honeypot-is",
+   "name": "Honeypot.is",
+   "url": "https://honeypot.is",
+   "category": "safety",
+   "what": "Simulates a buy and a sell on EVM tokens to catch coins you cannot sell.",
+   "checked": "2026-12-11"
+  },
+  {
+   "id": "revoke-cash",
+   "name": "Revoke.cash",
+   "url": "https://revoke.cash",
+   "category": "safety",
+   "what": "See and cancel token approvals you gave to old contracts.",
+   "checked": "2026-12-11"
+  },
+  {
+   "id": "de-fi-scanner",
+   "name": "De.Fi Scanner",
+   "url": "https://de.fi/scanner",
+   "category": "safety",
+   "what": "Contract scanner for EVM tokens: owner powers, proxies, honeypot flags.",
+   "checked": "2026-12-11"
+  },
+  {
+   "id": "dex-screener",
+   "name": "DEX Screener",
+   "url": "https://dexscreener.com",
+   "category": "data",
+   "what": "Live charts and new pairs for every major chain.",
+   "checked": "2026-12-11"
+  },
+  {
+   "id": "coinglass",
+   "name": "CoinGlass",
+   "url": "https://www.coinglass.com",
+   "category": "data",
+   "what": "Funding, open interest and liquidation maps across perps venues.",
+   "checked": "2026-12-11"
+  },
+  {
+   "id": "hyperdash",
+   "name": "Hyperdash",
+   "url": "https://hyperdash.com",
+   "category": "data",
+   "what": "Hyperliquid trader analytics: top wallets, positions and liquidation levels.",
+   "checked": "2026-12-11"
+  },
+  {
+   "id": "polymarket-analytics",
+   "name": "Polymarket Analytics",
+   "url": "https://polymarketanalytics.com",
+   "category": "data",
+   "what": "Trader leaderboards and market stats for Polymarket.",
+   "checked": "2026-12-11"
+  },
+  {
+   "id": "pump",
+   "name": "Pump",
+   "url": "https://pump.fun/join/savipww",
+   "category": "venue",
+   "what": "App to trade memecoins and perps (perps through Hyperliquid). 10% off trading fees through this link.",
+   "checked": "2026-12-15"
+  },
+  {
+   "id": "fomo",
+   "name": "fomo",
+   "url": "https://fomo.family/r/savipww",
+   "category": "venue",
+   "what": "App to trade memecoins and perps from one balance. savipww trades here.",
+   "checked": "2026-12-11"
+  },
+  {
+   "id": "polymarket",
+   "name": "Polymarket",
+   "url": "https://polymarket.com/?via=savip",
+   "category": "venue",
+   "what": "Prediction markets: contracts on real events, priced in cents. The prediction market bots and tools here work with it.",
+   "checked": "2026-12-11"
+  },
+  {
+   "id": "grokbots-trade",
+   "name": "grokbots.trade",
+   "url": "https://grokbots.trade",
+   "category": "data",
+   "what": "Our site with every checked Grok Bot, filters and a pick-10 prompt.",
+   "checked": "2026-12-11"
+  }
+ ]
+}

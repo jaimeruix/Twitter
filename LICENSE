@@ -1,0 +1,32 @@
+Code (scripts/, tests/, examples/): MIT License
+
+Copyright (c) 2026 savipww
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Written content and data (README files, prompts/, checklists/, guides/, data/):
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+Credit @savipww with a link to https://github.com/blsssdsavip/ai-trading-desk
+
+Not covered by these licenses:
+- Grok Bot names, descriptions and faces. Bot names, descriptions and faces belong to their authors and to xAI, quoted to identify each bot.
+- Tool names and descriptions: they quote each project, and every linked tool keeps its own license.
+- Logos and marks: they belong to their owners.
+- The fonts in assets/fonts/: SIL Open Font License 1.1, text in assets/fonts/OFL.txt.
