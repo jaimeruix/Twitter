@@ -24,3 +24,16 @@ El stop de 1,5 ATR parecía mejor en BTC y ETH (471 operaciones, +0,243 R), pero
 ## Repetirlo
 
 `python research/backtest_breakout.py`, `python research/checks.py` y `python research/fresh_coins.py`. Las cifras cambian un poco al llegar datos nuevos.
+
+# Segundo estudio: tres estrategias lentas
+
+Fecha: 2026-12-23. Reglas y cinco condiciones para aprobar escritas antes de ver resultados: ver la cabecera de [slow_strategies.py](slow_strategies.py). Cartera de BTC y ETH, examen de 2024-01-01 a 2026-12-22. **Ninguna aprueba.**
+
+| Estrategia | 1.000 $ en el examen | Caída máxima | Operaciones | Mejor que señales al azar | Otras monedas en positivo |
+|---|---|---|---|---|---|
+| A tendencia (media de 200 días) | 1.012 $ | 20 % | 12 | 51 % | 1 de 6 |
+| B canal (55 y 20 días) | 1.396 $ | 14 % | 28 | 89 % (hacía falta 95 %) | 5 de 6 |
+| C momento (90 días) | 1.107 $ | 14 % | 15 | 68 % | 2 de 6 |
+| Comprar y mantener | 872 $ | 68 % | | | |
+
+B cumple cuatro de cinco condiciones. Es candidata a práctica simulada, no a dinero real. Son pocas operaciones, y al probar tres ideas es más fácil que una salga bien por suerte. Las monedas elegidas son las que han sobrevivido hasta hoy, lo que favorece los resultados.
