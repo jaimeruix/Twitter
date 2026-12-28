@@ -1,4 +1,6 @@
 """El filtro de datos tiene que cazar errores metidos a propósito y dejar pasar los días sanos."""
+import random
+
 from simulacion.fase1_datos import DAY, INICIO, SEMANA, bloquear_saltos, comparar, contrastar_antiguo
 
 
@@ -58,3 +60,37 @@ def test_tramo_antiguo():
     assert antiguo(kraken_parado) == (set(), {4, 5})   # cierre del 4 y apertura del 5
     def falta(cb, n, s): del cb[8]
     assert antiguo(falta) == ({8}, set(range(7, 14)))
+
+
+def test_un_cierre_falso_no_bloquea_los_dias_siguientes():
+    for falso in (1e6, 1.0):
+        a, b = velas(10), velas(10)
+        b[4][4] = falso
+        assert [f['ts'] // DAY for f in bloquear_saltos(comparar(a, b)) if f['motivos']] == [5]
+
+
+def test_la_regla_del_50_no_encadena():
+    """Saltos enormes al azar, reales y falsos. Si un precio lleva ya 3 días limpios y estable, el siguiente no se bloquea."""
+    regla = 'precio a más del 50 % del último cierre fiable'
+    comprobados = 0
+    for semilla in range(2000):
+        r, a, b, p = random.Random(semilla), [], [], 100.0
+        for i in range(60):
+            if r.random() < .05: p *= r.choice((.3, 3))
+            falso = r.choice((.01, 100)) if r.random() < .05 else 1
+            v = [i * DAY, p * falso, p * falso * 1.01, p * falso * .99, p * falso, 10.0]
+            a.append(v); b.append(list(v))
+            if r.random() < .05: b[-1][4] = 1e6
+        previos = [not f['motivos'] for f in comparar(a, b)]
+        filas = bloquear_saltos(comparar(a, b))
+        for i in range(3, 60):
+            if all(previos[i - 3:i + 1]) and len({a[k][4] for k in range(i - 3, i + 1)}) == 1:
+                comprobados += 1
+                assert regla not in filas[i]['motivos']
+    assert comprobados > 10000
+
+
+def test_un_precio_nuevo_y_real_se_acepta_al_cuarto_dia():
+    a, b = velas(12), velas(12)
+    for v in a[4:] + b[4:]: v[1:5] = [x * 1.7 for x in v[1:5]]
+    assert [f['ts'] // DAY for f in bloquear_saltos(comparar(a, b)) if f['motivos']] == [5, 6, 7]

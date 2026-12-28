@@ -20,6 +20,7 @@ CAMPOS = ('apertura', 'maximo', 'minimo', 'cierre', 'volumen')
 MAX_DIF_CIERRE = 0.005   # apertura y cierre: 0,5 %
 MAX_DIF_EXTREMO = 0.02   # máximo y mínimo: 2 % (los picos de un instante varían más entre casas)
 SALTO_MAX = 0.5          # un máximo o mínimo a más del 50 % del último cierre fiable se bloquea aunque coincidan
+DIAS_CONFIRMAR = 3       # días seguidos y parecidos entre sí tras los que un precio nuevo se da por real
 RETRASO_MAX = 600        # si Kraken tarda más de 10 minutos en operar tras medianoche, ese precio no sirve para contrastar
 INICIO = 1514419200      # 2017-12-28, jueves: las semanas de Kraken empiezan en jueves
 SEMANA = 7 * DAY
@@ -117,16 +118,24 @@ def comparar(kr, cb):
 
 
 def bloquear_saltos(filas):
-    """Caza un precio disparatado aunque salga igual en las dos fuentes."""
-    ref, seguidos = None, 0
+    """Caza un precio disparatado aunque salga igual en las dos fuentes. La referencia es el último cierre de un día
+    limpio. Para no bloquear en cadena si se queda vieja, se acepta un precio nuevo cuando aguanta tres días
+    limpios seguidos y parecidos entre sí. Esos tres días quedan bloqueados."""
+    def lejos(velas, ref): return max(v[2] for v in velas) > ref * (1 + SALTO_MAX) or min(v[3] for v in velas) < ref * (1 - SALTO_MAX)
+    ref = nuevo = None   # nuevo: último cierre del posible precio nuevo
+    seguidos = 0
     for f in filas:
         velas = [v for v in (f['kraken'], f['coinbase']) if v]
         if not velas: continue
-        if ref and (max(v[2] for v in velas) > ref * (1 + SALTO_MAX) or min(v[3] for v in velas) < ref * (1 - SALTO_MAX)):
+        limpio, cierre = not f['motivos'], velas[-1][4]
+        if ref and lejos(velas, ref):
             f['motivos'].append('precio a más del 50 % del último cierre fiable')
-            seguidos += 1
-            if seguidos < 3: continue   # tres días seguidos: el precio nuevo es real y pasa a ser la referencia
-        ref, seguidos = velas[-1][4], 0
+            if not limpio: nuevo, seguidos = None, 0
+            else:
+                seguidos = seguidos + 1 if nuevo and not lejos(velas, nuevo) else 1
+                nuevo = cierre
+            if seguidos == DIAS_CONFIRMAR: ref, nuevo, seguidos = cierre, None, 0
+        elif limpio: ref, nuevo, seguidos = cierre, None, 0
     return filas
 
 
