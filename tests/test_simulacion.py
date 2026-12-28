@@ -1,5 +1,5 @@
 """El filtro de datos tiene que cazar errores metidos a propósito y dejar pasar los días sanos."""
-from simulacion.fase1_datos import comparar, DAY
+from simulacion.fase1_datos import DAY, INICIO, SEMANA, bloquear_saltos, comparar, contrastar_antiguo
 
 
 def velas(n=6): return [[i * DAY, 100.0, 105.0, 95.0, 101.0, 10.0] for i in range(1, n + 1)]
@@ -29,3 +29,32 @@ def test_dia_que_falta_en_las_dos_tambien_se_ve():
     a, b = velas(), velas()
     del a[2], b[2]
     assert motivos(a, b) == {3: ['falta en kraken', 'falta en coinbase']}
+
+
+def test_mismo_precio_falso_en_las_dos_se_bloquea():
+    a, b = velas(), velas()
+    for v in (a, b): v[3][2] = v[3][4] = 1e6
+    assert [f['ts'] // DAY for f in bloquear_saltos(comparar(a, b)) if f['motivos']] == [4]
+
+
+def antiguo(cambio=None):
+    cb = [[INICIO + i * DAY, 100.0, 105.0, 95.0, 100.0, 10.0] for i in range(14)]
+    noche = {INICIO + i * DAY: (5, 100.0) for i in range(15)}
+    sem = [[INICIO + i * SEMANA, 100.0, 105.0, 95.0, 100.0, 70.0] for i in range(2)]
+    if cambio: cambio(cb, noche, sem)
+    f = contrastar_antiguo(cb, noche, sem)
+    return ({i for i, x in enumerate(f) if x['motivos']}, {i for i, x in enumerate(f) if x['huecos']})
+
+
+def test_tramo_antiguo():
+    assert antiguo() == (set(), set())
+    def cierre(cb, n, s): cb[3][4] = 101.0
+    assert antiguo(cierre) == ({3}, set())
+    def pico_coinbase(cb, n, s): cb[4][3] = 80.0       # se sabe el día
+    assert antiguo(pico_coinbase) == ({4}, set())
+    def pico_kraken(cb, n, s): s[0][3] = 80.0          # no se sabe: cae la semana
+    assert antiguo(pico_kraken) == (set(range(7)), set())
+    def kraken_parado(cb, n, s): n[INICIO + 5 * DAY] = (7200, 100.0)
+    assert antiguo(kraken_parado) == (set(), {4, 5})   # cierre del 4 y apertura del 5
+    def falta(cb, n, s): del cb[8]
+    assert antiguo(falta) == ({8}, set(range(7, 14)))
