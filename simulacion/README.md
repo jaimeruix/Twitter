@@ -9,7 +9,8 @@ Cuenta ficticia de 10.000 €, pérdida máxima prevista del 0,5 % por operació
 | 1. Datos | Aprobada |
 | 2. Ideas | Aprobada |
 | 3. Pruebas | Hecha: ninguna regla cumple las 5 condiciones |
-| 4. Juez | Sin empezar |
+| 4. Juez | Hecha: ninguna aprueba. Ver [INFORME.md](INFORME.md) |
+| Seguimiento | Propuesto en [SEGUIMIENTO.md](SEGUIMIENTO.md), sin activar |
 
 ## Fase 1
 
