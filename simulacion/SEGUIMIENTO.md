@@ -1,6 +1,6 @@
-# Propuesta de seguimiento con dinero ficticio
+# Seguimiento con dinero ficticio
 
-**Estado: sin activar.** Hace falta el OK del usuario. No hay ninguna tarea programada ni ningún programa en marcha.
+**Estado: activo desde el 2026-12-28**, con el OK del usuario. Una tarea programada hace la revisión el día 2 de cada mes.
 
 ## Qué se sigue
 
@@ -8,7 +8,7 @@ T1, T2 y R1, tal como están en `fase2_reglas.py` del commit `b44c13d`. Son regl
 
 - Tres cuentas ficticias nuevas de 10.000 €, una por regla. Mismos stops, comisiones, riesgo del 0,5 % y tratamiento de días dudosos.
 - Empiezan sin posiciones. El histórico solo sirve para calcular las medias.
-- Cuenta desde el cierre del día en que se dé el OK. La primera compra posible es en la apertura siguiente. No se añade nada anterior.
+- Cuenta desde el cierre del 2026-12-28. La primera compra posible es en la apertura del 2026-12-29. No se añade nada anterior.
 - Sin claves, sin cuentas en plataformas y sin código que envíe órdenes. Solo lee precios públicos.
 
 ## Revisión mensual
@@ -46,3 +46,20 @@ Estimaciones a partir de las operaciones del backtest, suponiendo que el futuro 
 - Una regla se descarta si, al llegar a 30 operaciones nuevas, no gana dinero después de comisiones.
 - Con 30 operaciones o más, se repiten las 5 condiciones usando solo datos nuevos, con la duración del azar igualada. El límite sigue en el 98 %.
 - Nada de esto autoriza a usar dinero real.
+
+## Cómo funciona
+
+`python -m simulacion.seguimiento --huella e42deef89e2f8f07` hace la revisión y guarda `seguimiento/resumen_FECHA.md`. La huella identifica las reglas, el motor, las condiciones y los datos base. La tarea programada lleva su propia copia de la huella: si algo de eso cambia, no coincide.
+
+| Qué pasa | Qué hace |
+|---|---|
+| Cambian reglas, motor, condiciones o datos base | Para, no calcula nada y avisa |
+| Alguien toca las velas guardadas | Para, no calcula nada y avisa |
+| Una operación ya anotada no sale igual | Para, no calcula nada y avisa |
+| No se pueden descargar los datos | Para, no calcula nada y avisa |
+| Una casa cambia un precio antiguo | Mantiene el guardado, calcula y avisa |
+| Faltan días o se ha saltado una revisión | Calcula y avisa |
+
+## Cómo pararlo
+
+Apagar o borrar la tarea "Seguimiento ficticio T1, T2 y R1" en las tareas programadas de Claude, o pedirlo en la conversación. Lo ya guardado se conserva.

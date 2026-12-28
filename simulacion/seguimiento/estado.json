@@ -1,0 +1,10 @@
+{
+ "ultimo": "2026-12-27",
+ "velas": {
+  "BTC_kraken.csv": "7503b67bd185f5e33509f04abbb4fd21b4e13b8cfb049786b179c6cb0071d330",
+  "BTC_coinbase.csv": "7503b67bd185f5e33509f04abbb4fd21b4e13b8cfb049786b179c6cb0071d330",
+  "ETH_kraken.csv": "7503b67bd185f5e33509f04abbb4fd21b4e13b8cfb049786b179c6cb0071d330",
+  "ETH_coinbase.csv": "7503b67bd185f5e33509f04abbb4fd21b4e13b8cfb049786b179c6cb0071d330"
+ },
+ "cerradas": {}
+}
