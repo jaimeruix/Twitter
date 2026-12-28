@@ -1,0 +1,698 @@
+version,regla,moneda,entrada,salida,motivo,compra,venta,unidades,ganancia
+todos los datos,T1 cruce de medias,BTC,2018-05-05,2018-05-12,stop,8101.0,6885.85,0.040646,-50.0
+todos los datos,T1 cruce de medias,ETH,2018-05-09,2018-05-12,stop,630.6,536.01,0.521381,-49.93
+todos los datos,T1 cruce de medias,BTC,2018-08-03,2018-08-08,stop,6510.2,5533.67,0.050073,-49.5
+todos los datos,T1 cruce de medias,ETH,2019-02-22,2019-07-29,regla,127.29,189.99,2.548135,158.96
+todos los datos,T1 cruce de medias,BTC,2019-02-27,2019-09-13,regla,3339.18,9435.71,0.096931,589.7
+todos los datos,T1 cruce de medias,ETH,2019-11-17,2019-11-22,regla,165.19,145.61,2.11274,-42.02
+todos los datos,T1 cruce de medias,BTC,2020-01-20,2020-03-09,stop,7852.46,6674.59,0.044269,-52.79
+todos los datos,T1 cruce de medias,ETH,2020-01-27,2020-03-12,stop,152.0,129.2,2.286383,-52.77
+todos los datos,T1 cruce de medias,ETH,2020-05-04,2021-06-21,regla,191.94,1891.16,1.792977,3042.93
+todos los datos,T1 cruce de medias,BTC,2020-05-07,2020-07-26,regla,8492.4,8335.7,0.040472,-7.02
+todos los datos,T1 cruce de medias,BTC,2020-07-29,2020-09-22,regla,9330.54,8868.1,0.037358,-17.96
+todos los datos,T1 cruce de medias,BTC,2020-09-27,2021-05-18,regla,9229.6,35818.78,0.037917,1006.46
+todos los datos,T1 cruce de medias,BTC,2021-08-10,2021-12-13,regla,39408.5,44290.7,0.012095,58.04
+todos los datos,T1 cruce de medias,ETH,2021-08-11,2021-09-21,stop,2680.82,2278.7,0.177722,-72.35
+todos los datos,T1 cruce de medias,BTC,2022-03-28,2022-04-11,stop,42650.1,36252.58,0.011165,-72.31
+todos los datos,T1 cruce de medias,ETH,2022-04-01,2022-05-06,stop,2968.49,2523.22,0.160217,-72.22
+todos los datos,T1 cruce de medias,ETH,2022-08-09,2022-08-27,stop,1743.87,1482.29,0.270334,-71.59
+todos los datos,T1 cruce de medias,ETH,2023-01-20,2023-06-18,regla,1431.79,1578.8,0.327611,47.18
+todos los datos,T1 cruce de medias,BTC,2023-01-21,2023-06-12,regla,20883.4,24124.1,0.02251,71.94
+todos los datos,T1 cruce de medias,BTC,2023-06-30,2023-08-17,stop,28013.5,23811.47,0.016884,-71.82
+todos los datos,T1 cruce de medias,ETH,2023-07-08,2023-07-26,regla,1706.95,1680.51,0.276983,-8.26
+todos los datos,T1 cruce de medias,ETH,2023-07-27,2023-08-03,regla,1689.9,1676.16,0.279224,-4.78
+todos los datos,T1 cruce de medias,BTC,2023-10-14,2024-05-17,regla,25573.51,60000.0,0.018386,631.4
+todos los datos,T1 cruce de medias,ETH,2023-11-01,2024-05-05,regla,1716.76,2897.57,0.276415,325.12
+todos los datos,T1 cruce de medias,BTC,2024-05-22,2024-06-24,stop,64441.2,54775.02,0.007785,-76.18
+todos los datos,T1 cruce de medias,ETH,2024-05-30,2024-07-04,stop,3483.73,2961.17,0.143866,-76.11
+todos los datos,T1 cruce de medias,BTC,2024-08-01,2024-08-05,stop,59725.1,50766.33,0.008316,-75.42
+todos los datos,T1 cruce de medias,BTC,2024-10-01,2025-02-21,regla,56874.6,93673.1,0.008689,318.44
+todos los datos,T1 cruce de medias,ETH,2024-11-01,2025-02-02,regla,2313.51,3014.69,0.214549,149.29
+todos los datos,T1 cruce de medias,BTC,2025-05-10,2025-09-06,regla,91472.6,94498.04,0.005571,15.82
+todos los datos,T1 cruce de medias,ETH,2025-05-19,2025-06-22,stop,2233.07,1898.11,0.228496,-77.48
+todos los datos,T1 cruce de medias,BTC,2025-09-22,2025-09-26,regla,98250.9,93512.2,0.005166,-25.47
+todos los datos,T1 cruce de medias,BTC,2025-10-04,2025-10-24,regla,104033.86,94736.9,0.004871,-46.25
+todos los datos,T1 cruce de medias,BTC,2026-04-25,2026-06-03,stop,66101.16,56185.99,0.007643,-76.72
+todos los datos,T1 cruce de medias,ETH,2026-04-25,2026-05-30,regla,1976.2,1725.87,0.255636,-64.94
+todos los datos,T1 cruce de medias,ETH,2026-08-09,2026-11-09,regla,1658.01,1906.19,0.301892,73.85
+todos los datos,T1 cruce de medias,BTC,2026-08-24,2026-11-15,regla,66515.1,58289.3,0.007592,-63.4
+todos los datos,T2 ruptura,BTC,2018-05-04,2018-05-12,regla,8099.28,7036.1,0.040655,-43.84
+todos los datos,T2 ruptura,ETH,2018-05-04,2018-05-11,stop,648.51,551.23,0.50772,-50.0
+todos los datos,T2 ruptura,BTC,2018-07-25,2018-08-04,stop,7188.14,6109.92,0.045378,-49.53
+todos los datos,T2 ruptura,BTC,2019-02-24,2019-06-10,regla,3631.01,6772.6,0.089383,279.88
+todos los datos,T2 ruptura,ETH,2019-02-24,2019-02-24,stop,139.0,118.15,2.334827,-49.28
+todos los datos,T2 ruptura,ETH,2019-04-03,2019-04-26,regla,146.97,136.75,2.212144,-23.24
+todos los datos,T2 ruptura,ETH,2019-05-15,2019-06-10,regla,194.33,205.0,1.710673,17.57
+todos los datos,T2 ruptura,BTC,2019-06-16,2019-07-15,regla,7895.8,9064.62,0.042042,48.43
+todos los datos,T2 ruptura,ETH,2019-06-18,2019-07-12,regla,244.37,238.64,1.36079,-8.45
+todos los datos,T2 ruptura,BTC,2020-01-15,2020-02-26,regla,7928.4,8555.7,0.042035,25.68
+todos los datos,T2 ruptura,ETH,2020-01-18,2020-03-01,regla,153.04,197.19,2.178528,95.42
+todos los datos,T2 ruptura,BTC,2020-05-03,2020-06-27,regla,8182.2,8166.5,0.041219,-1.32
+todos los datos,T2 ruptura,ETH,2020-05-29,2020-06-22,regla,198.54,203.53,1.701703,7.81
+todos los datos,T2 ruptura,ETH,2020-07-23,2020-09-04,regla,228.8,323.6,1.474978,139.01
+todos los datos,T2 ruptura,BTC,2020-07-29,2020-08-26,regla,9330.54,9590.1,0.036387,8.76
+todos los datos,T2 ruptura,BTC,2020-10-21,2021-01-28,regla,10083.73,25125.1,0.03395,509.46
+todos los datos,T2 ruptura,ETH,2020-11-06,2021-02-24,regla,352.88,1297.05,0.979951,923.62
+todos los datos,T2 ruptura,BTC,2021-02-09,2021-04-19,regla,38516.19,47133.16,0.010245,87.41
+todos los datos,T2 ruptura,ETH,2021-04-01,2021-05-20,regla,1636.12,2006.67,0.240464,88.23
+todos los datos,T2 ruptura,BTC,2021-07-28,2021-09-09,regla,33404.9,38983.26,0.011834,65.16
+todos los datos,T2 ruptura,ETH,2021-08-02,2021-09-21,regla,2157.32,2538.54,0.183276,69.01
+todos los datos,T2 ruptura,BTC,2021-10-07,2021-11-19,regla,47800.2,50105.5,0.008362,18.46
+todos los datos,T2 ruptura,ETH,2021-10-16,2021-11-19,regla,3328.1,3519.53,0.120538,22.25
+todos los datos,T2 ruptura,BTC,2022-03-02,2022-04-12,regla,39930.0,36335.06,0.010044,-36.87
+todos los datos,T2 ruptura,ETH,2022-03-27,2022-04-24,regla,2864.9,2719.58,0.140061,-21.14
+todos los datos,T2 ruptura,ETH,2022-08-06,2022-08-27,regla,1705.7,1514.43,0.234015,-45.51
+todos los datos,T2 ruptura,BTC,2022-08-13,2022-08-20,regla,23787.7,20746.8,0.016845,-51.97
+todos los datos,T2 ruptura,ETH,2023-01-11,2023-02-11,regla,1243.93,1417.59,0.318305,54.43
+todos los datos,T2 ruptura,BTC,2023-01-13,2023-02-10,regla,17367.58,20296.94,0.022834,66.03
+todos los datos,T2 ruptura,BTC,2023-02-16,2023-03-09,regla,22739.7,20565.5,0.017587,-39.0
+todos los datos,T2 ruptura,ETH,2023-02-16,2023-03-09,regla,1565.73,1452.01,0.255409,-29.82
+todos los datos,T2 ruptura,BTC,2023-03-17,2023-04-22,regla,23594.31,24798.5,0.016854,19.48
+todos los datos,T2 ruptura,ETH,2023-03-18,2023-04-25,regla,1677.63,1666.17,0.237712,-3.52
+todos los datos,T2 ruptura,BTC,2023-06-22,2023-07-15,regla,27276.06,27036.7,0.014598,-4.29
+todos los datos,T2 ruptura,ETH,2023-07-04,2023-07-23,regla,1791.13,1678.64,0.222634,-25.82
+todos los datos,T2 ruptura,BTC,2023-10-17,2024-01-15,regla,27012.99,38125.62,0.014703,162.44
+todos los datos,T2 ruptura,ETH,2023-10-24,2024-03-20,regla,1655.42,2905.55,0.241091,300.3
+todos los datos,T2 ruptura,BTC,2024-02-11,2024-04-16,regla,44138.8,59743.0,0.009236,143.17
+todos los datos,T2 ruptura,ETH,2024-05-22,2024-06-11,regla,3480.6,3403.43,0.119846,-10.07
+todos los datos,T2 ruptura,BTC,2024-09-27,2024-12-23,regla,58329.32,91182.16,0.007146,233.69
+todos los datos,T2 ruptura,ETH,2024-10-21,2024-11-05,regla,2525.24,2203.53,0.165525,-54.03
+todos los datos,T2 ruptura,ETH,2024-11-07,2024-12-20,regla,2534.33,3296.0,0.164867,124.61
+todos los datos,T2 ruptura,BTC,2025-01-19,2025-02-05,regla,101466.6,94329.8,0.004207,-30.84
+todos los datos,T2 ruptura,BTC,2025-05-02,2025-05-31,regla,85446.53,91712.8,0.004983,30.34
+todos los datos,T2 ruptura,ETH,2025-05-09,2025-06-06,regla,1965.0,2109.01,0.217224,30.4
+todos los datos,T2 ruptura,ETH,2025-06-11,2025-06-20,stop,2462.39,2093.03,0.173736,-64.96
+todos los datos,T2 ruptura,ETH,2025-07-11,2025-09-23,regla,2515.35,3560.06,0.169228,175.77
+todos los datos,T2 ruptura,BTC,2025-07-12,2025-08-02,regla,100108.55,97847.0,0.004252,-10.46
+todos los datos,T2 ruptura,BTC,2025-08-14,2025-08-20,regla,104946.6,96963.8,0.004133,-33.83
+todos los datos,T2 ruptura,BTC,2025-10-06,2025-10-17,regla,105048.9,92502.91,0.004093,-52.16
+todos los datos,T2 ruptura,BTC,2026-01-14,2026-01-26,regla,81908.2,73011.3,0.005229,-47.33
+todos los datos,T2 ruptura,ETH,2026-01-14,2026-01-21,regla,2855.43,2504.21,0.149982,-53.48
+todos los datos,T2 ruptura,BTC,2026-04-18,2026-05-23,regla,65551.9,65061.7,0.006483,-4.02
+todos los datos,T2 ruptura,ETH,2026-04-18,2026-05-16,regla,2057.32,1913.25,0.206553,-30.58
+todos los datos,T2 ruptura,BTC,2026-08-20,2026-09-16,regla,59341.5,65524.55,0.007142,43.27
+todos los datos,T2 ruptura,ETH,2026-08-20,2026-10-09,regla,1928.25,2206.54,0.219788,60.26
+todos los datos,T2 ruptura,BTC,2026-09-19,2026-10-17,regla,70345.74,72537.83,0.00608,12.46
+todos los datos,T3 impulso,BTC,2018-05-04,2018-05-12,stop,8099.28,6884.39,0.040655,-50.0
+todos los datos,T3 impulso,ETH,2018-05-07,2018-05-08,regla,659.2,631.21,0.499315,-14.62
+todos los datos,T3 impulso,ETH,2018-06-28,2018-07-12,regla,383.0,381.3,0.854163,-2.1
+todos los datos,T3 impulso,ETH,2019-02-19,2019-03-04,stop,127.98,108.78,2.555675,-49.67
+todos los datos,T3 impulso,BTC,2019-03-07,2019-03-21,regla,3407.07,3531.01,0.095519,11.18
+todos los datos,T3 impulso,BTC,2019-03-28,2019-09-21,regla,3576.6,9230.0,0.091094,513.83
+todos los datos,T3 impulso,ETH,2019-03-28,2019-08-13,regla,123.66,188.69,2.63462,170.51
+todos los datos,T3 impulso,BTC,2020-01-18,2020-01-24,regla,8021.24,7595.8,0.043427,-19.15
+todos los datos,T3 impulso,BTC,2020-02-07,2020-03-08,stop,8902.12,7566.8,0.039059,-52.8
+todos los datos,T3 impulso,ETH,2020-02-07,2020-03-09,stop,194.19,165.06,1.790509,-52.8
+todos los datos,T3 impulso,ETH,2020-03-20,2020-03-20,stop,128.83,109.51,2.671996,-52.27
+todos los datos,T3 impulso,ETH,2020-03-24,2020-03-29,regla,127.05,118.17,2.695884,-24.6
+todos los datos,T3 impulso,ETH,2020-04-05,2020-04-14,regla,133.99,143.61,2.550206,23.83
+todos los datos,T3 impulso,ETH,2020-04-19,2020-05-07,regla,172.81,184.48,1.981868,22.42
+todos los datos,T3 impulso,BTC,2020-05-31,2020-09-06,regla,8710.0,8599.3,0.039406,-5.04
+todos los datos,T3 impulso,ETH,2020-05-31,2020-06-01,regla,218.89,208.35,1.567973,-17.2
+todos los datos,T3 impulso,ETH,2020-06-07,2020-10-31,regla,214.66,328.35,1.595439,180.52
+todos los datos,T3 impulso,BTC,2020-09-17,2021-05-16,regla,9290.2,38517.81,0.037401,1091.35
+todos los datos,T3 impulso,ETH,2020-11-07,2021-07-02,regla,384.78,1779.85,0.9178,1278.41
+todos los datos,T3 impulso,ETH,2021-07-07,2021-07-11,regla,1964.1,1779.07,0.21713,-40.99
+todos los datos,T3 impulso,BTC,2021-08-16,2021-09-21,stop,39840.22,33864.19,0.010671,-64.55
+todos los datos,T3 impulso,ETH,2021-08-18,2022-01-07,regla,2572.43,3016.66,0.165023,72.39
+todos los datos,T3 impulso,BTC,2021-12-07,2021-12-18,regla,44810.0,41068.76,0.009595,-36.72
+todos los datos,T3 impulso,BTC,2021-12-20,2022-01-01,regla,41525.3,40650.2,0.010277,-9.84
+todos los datos,T3 impulso,BTC,2022-04-22,2022-05-06,regla,37369.97,34668.5,0.011342,-31.46
+todos los datos,T3 impulso,ETH,2022-04-22,2022-05-06,regla,2755.56,2606.69,0.153808,-23.72
+todos los datos,T3 impulso,ETH,2022-09-10,2022-09-16,stop,1710.91,1454.27,0.246667,-64.08
+todos los datos,T3 impulso,ETH,2023-01-18,2023-01-25,regla,1452.1,1427.73,0.289177,-7.88
+todos los datos,T3 impulso,BTC,2023-02-07,2023-06-15,regla,21220.2,23179.0,0.019776,37.86
+todos los datos,T3 impulso,ETH,2023-02-07,2023-06-15,regla,1505.01,1522.55,0.278829,4.05
+todos los datos,T3 impulso,BTC,2023-06-24,2023-07-11,regla,28173.31,27636.32,0.014944,-8.86
+todos los datos,T3 impulso,BTC,2023-10-24,2024-06-03,regla,31006.9,62428.48,0.013569,425.1
+todos los datos,T3 impulso,ETH,2023-11-10,2024-06-05,regla,1990.13,3499.47,0.212177,319.08
+todos los datos,T3 impulso,ETH,2024-06-18,2024-06-24,regla,3268.94,3198.48,0.136205,-10.48
+todos los datos,T3 impulso,ETH,2024-07-16,2024-07-26,regla,3202.02,2925.86,0.138944,-39.22
+todos los datos,T3 impulso,BTC,2024-07-31,2024-08-03,regla,61187.9,56325.5,0.00725,-36.1
+todos los datos,T3 impulso,BTC,2024-10-30,2025-02-20,regla,67148.64,92670.8,0.006589,167.1
+todos los datos,T3 impulso,ETH,2024-11-08,2025-02-03,stop,2683.18,2280.7,0.165136,-67.28
+todos los datos,T3 impulso,BTC,2025-05-27,2025-08-21,regla,96136.8,98042.63,0.004636,7.94
+todos los datos,T3 impulso,ETH,2025-06-03,2025-06-21,stop,2278.88,1937.05,0.195332,-67.59
+todos los datos,T3 impulso,ETH,2025-06-25,2025-11-05,regla,2109.58,2860.1,0.209868,156.47
+todos los datos,T3 impulso,BTC,2025-09-19,2025-10-11,regla,99345.8,98226.25,0.004591,-6.05
+todos los datos,T3 impulso,BTC,2026-05-06,2026-06-02,stop,69077.7,58716.04,0.006496,-68.13
+todos los datos,T3 impulso,ETH,2026-05-06,2026-05-28,stop,2015.64,1713.29,0.2226,-68.13
+todos los datos,T3 impulso,ETH,2026-08-21,2026-11-14,stop,1991.66,1692.91,0.223035,-67.45
+todos los datos,T3 impulso,BTC,2026-09-01,2026-11-15,stop,67629.8,57485.33,0.006582,-67.6
+todos los datos,R1 caída en tendencia alcista,ETH,2019-04-26,2019-05-03,regla,136.78,142.07,3.587346,17.98
+todos los datos,R1 caída en tendencia alcista,BTC,2019-07-02,2019-07-04,regla,9374.2,10608.38,0.052437,63.67
+todos los datos,R1 caída en tendencia alcista,ETH,2019-07-02,2019-07-08,regla,260.36,273.0,1.887906,22.86
+todos los datos,R1 caída en tendencia alcista,ETH,2019-07-13,2019-07-14,stop,244.9,220.41,2.02452,-50.52
+todos los datos,R1 caída en tendencia alcista,BTC,2019-07-16,2019-07-16,stop,9653.67,8688.3,0.051102,-50.27
+todos los datos,R1 caída en tendencia alcista,ETH,2019-08-11,2019-08-14,stop,184.15,165.74,2.66554,-50.02
+todos los datos,R1 caída en tendencia alcista,BTC,2019-08-15,2019-08-20,regla,9005.0,9855.57,0.054237,45.11
+todos los datos,R1 caída en tendencia alcista,BTC,2019-09-26,2019-10-06,regla,7722.06,7420.1,0.063535,-20.15
+todos los datos,R1 caída en tendencia alcista,ETH,2020-02-27,2020-03-07,regla,205.72,217.78,2.380078,27.7
+todos los datos,R1 caída en tendencia alcista,BTC,2020-02-28,2020-03-06,regla,8023.85,8082.3,0.061045,2.58
+todos los datos,R1 caída en tendencia alcista,ETH,2020-03-11,2020-03-12,stop,177.44,159.7,2.767784,-50.04
+todos los datos,R1 caída en tendencia alcista,BTC,2020-05-13,2020-05-14,regla,8146.9,8614.32,0.059981,27.03
+todos los datos,R1 caída en tendencia alcista,ETH,2020-05-13,2020-05-15,regla,175.43,187.71,2.785362,33.19
+todos los datos,R1 caída en tendencia alcista,BTC,2020-05-25,2020-05-29,regla,8008.0,8629.29,0.06139,37.12
+todos los datos,R1 caída en tendencia alcista,BTC,2020-09-04,2020-09-13,regla,8637.57,8827.77,0.057127,9.87
+todos los datos,R1 caída en tendencia alcista,ETH,2020-09-06,2020-09-12,regla,283.57,316.25,1.739672,55.81
+todos los datos,R1 caída en tendencia alcista,ETH,2020-09-23,2020-09-28,regla,294.31,307.28,1.687537,20.87
+todos los datos,R1 caída en tendencia alcista,ETH,2020-11-29,2020-11-30,regla,450.32,481.58,1.105177,33.52
+todos los datos,R1 caída en tendencia alcista,BTC,2021-01-13,2021-01-14,regla,27915.8,30726.1,0.017887,49.22
+todos los datos,R1 caída en tendencia alcista,ETH,2021-01-13,2021-01-15,regla,860.84,1011.57,0.580019,86.34
+todos los datos,R1 caída en tendencia alcista,BTC,2021-01-22,2021-01-29,regla,25383.5,27520.4,0.019933,41.54
+todos los datos,R1 caída en tendencia alcista,ETH,2021-01-22,2021-01-25,regla,914.28,1144.38,0.553391,126.2
+todos los datos,R1 caída en tendencia alcista,ETH,2021-02-24,2021-02-24,stop,1298.0,1168.2,0.396155,-52.4
+todos los datos,R1 caída en tendencia alcista,BTC,2021-02-25,2021-02-26,stop,40907.5,36816.75,0.012507,-52.14
+todos los datos,R1 caída en tendencia alcista,ETH,2021-03-25,2021-03-28,regla,1341.64,1451.73,0.379446,40.71
+todos los datos,R1 caída en tendencia alcista,BTC,2021-03-26,2021-03-28,regla,43659.3,47319.3,0.011663,41.63
+todos los datos,R1 caída en tendencia alcista,BTC,2021-04-19,2021-04-22,stop,47168.2,42451.38,0.010879,-52.29
+todos los datos,R1 caída en tendencia alcista,ETH,2021-04-20,2021-04-21,regla,1801.34,1938.39,0.284599,37.94
+todos los datos,R1 caída en tendencia alcista,BTC,2021-05-13,2021-05-16,stop,41067.62,36960.86,0.012477,-52.22
+todos los datos,R1 caída en tendencia alcista,ETH,2021-05-17,2021-05-17,stop,2947.78,2653.0,0.172962,-51.95
+todos los datos,R1 caída en tendencia alcista,BTC,2021-05-21,2021-05-21,stop,33336.7,30003.03,0.015218,-51.69
+todos los datos,R1 caída en tendencia alcista,ETH,2021-05-30,2021-06-01,regla,1876.55,2213.33,0.268988,89.49
+todos los datos,R1 caída en tendencia alcista,ETH,2021-06-09,2021-06-15,regla,2063.01,2130.36,0.246804,15.59
+todos los datos,R1 caída en tendencia alcista,ETH,2021-06-20,2021-06-21,stop,1830.23,1647.21,0.278612,-51.96
+todos los datos,R1 caída en tendencia alcista,ETH,2021-06-22,2021-06-29,regla,1583.17,1746.07,0.320481,51.14
+todos los datos,R1 caída en tendencia alcista,ETH,2021-07-13,2021-07-19,stop,1713.73,1542.36,0.297529,-51.96
+todos los datos,R1 caída en tendencia alcista,ETH,2021-09-09,2021-09-13,stop,2962.25,2666.03,0.171267,-51.7
+todos los datos,R1 caída en tendencia alcista,ETH,2021-09-21,2021-09-21,stop,2539.78,2285.8,0.198757,-51.44
+todos los datos,R1 caída en tendencia alcista,ETH,2021-09-25,2021-10-01,regla,2501.82,2592.26,0.200764,17.13
+todos los datos,R1 caída en tendencia alcista,BTC,2021-11-19,2021-11-26,regla,50105.85,52619.4,0.010041,24.21
+todos los datos,R1 caída en tendencia alcista,ETH,2021-11-19,2021-11-21,regla,3519.58,3920.04,0.14294,56.18
+todos los datos,R1 caída en tendencia alcista,BTC,2021-12-05,2021-12-13,regla,43610.1,44290.7,0.011627,6.89
+todos los datos,R1 caída en tendencia alcista,ETH,2021-12-14,2021-12-19,regla,3355.31,3523.92,0.151222,24.46
+todos los datos,R1 caída en tendencia alcista,ETH,2021-12-30,2022-01-07,stop,3197.49,2877.74,0.159062,-51.83
+todos los datos,R1 caída en tendencia alcista,BTC,2023-04-22,2023-04-28,regla,24804.7,26729.3,0.020402,38.21
+todos los datos,R1 caída en tendencia alcista,ETH,2023-04-22,2023-04-29,regla,1681.81,1716.89,0.300884,9.53
+todos los datos,R1 caída en tendencia alcista,ETH,2023-06-15,2023-06-20,regla,1523.04,1588.73,0.333804,20.89
+todos los datos,R1 caída en tendencia alcista,ETH,2024-01-25,2024-01-30,regla,2054.53,2138.86,0.247951,19.87
+todos los datos,R1 caída en tendencia alcista,ETH,2024-03-17,2024-03-19,stop,3235.0,2911.5,0.157774,-52.01
+todos los datos,R1 caída en tendencia alcista,BTC,2024-03-20,2024-03-25,regla,57002.05,62194.73,0.008909,45.2
+todos los datos,R1 caída en tendencia alcista,ETH,2024-04-14,2024-04-21,regla,2873.89,2967.39,0.177482,15.56
+todos los datos,R1 caída en tendencia alcista,ETH,2024-12-20,2024-12-30,regla,3298.58,3210.28,0.154863,-14.68
+todos los datos,R1 caída en tendencia alcista,ETH,2025-01-10,2025-01-16,regla,3131.49,3349.74,0.162896,34.5
+todos los datos,R1 caída en tendencia alcista,BTC,2025-02-27,2025-03-03,regla,80187.24,90598.2,0.006383,65.36
+todos los datos,R1 caída en tendencia alcista,BTC,2025-03-08,2025-03-10,stop,80102.84,72092.56,0.006429,-52.48
+todos los datos,R1 caída en tendencia alcista,ETH,2025-08-03,2025-08-05,regla,2930.83,3210.99,0.174842,47.91
+todos los datos,R1 caída en tendencia alcista,ETH,2025-08-20,2025-08-23,regla,3503.58,4100.1,0.14693,86.53
+todos los datos,R1 caída en tendencia alcista,ETH,2025-09-26,2025-09-30,regla,3327.93,3593.46,0.155961,40.33
+todos los datos,R1 caída en tendencia alcista,ETH,2025-10-11,2025-10-21,regla,3339.83,3418.04,0.155998,11.15
+todos los datos,R1 caída en tendencia alcista,ETH,2025-11-06,2025-11-10,regla,2979.42,3099.36,0.175052,19.93
+todos los datos,R1 caída en tendencia alcista,ETH,2026-11-10,2026-11-14,stop,1900.63,1710.57,0.274925,-53.25
+todos los datos,R2 caída exagerada,BTC,2018-02-02,2018-02-02,stop,7170.7,6453.63,0.068428,-50.0
+todos los datos,R2 caída exagerada,BTC,2018-02-05,2018-02-05,stop,6525.79,5873.21,0.074815,-49.75
+todos los datos,R2 caída exagerada,ETH,2018-02-05,2018-02-05,stop,658.99,593.09,0.74083,-49.75
+todos los datos,R2 caída exagerada,ETH,2018-03-08,2018-03-09,stop,608.8,547.92,0.793925,-49.25
+todos los datos,R2 caída exagerada,BTC,2018-03-09,2018-03-09,stop,7549.0,6794.1,0.063827,-49.1
+todos los datos,R2 caída exagerada,BTC,2018-03-11,2018-03-14,stop,7140.0,6426.0,0.067019,-48.76
+todos los datos,R2 caída exagerada,BTC,2018-03-15,2018-03-18,stop,6636.76,5973.08,0.07174,-48.52
+todos los datos,R2 caída exagerada,ETH,2018-03-15,2018-03-17,stop,496.72,447.05,0.958487,-48.51
+todos los datos,R2 caída exagerada,BTC,2018-03-30,2018-04-13,regla,5749.1,6423.0,0.081989,54.25
+todos los datos,R2 caída exagerada,ETH,2018-03-30,2018-04-12,regla,311.2,347.32,1.514585,53.71
+todos los datos,R2 caída exagerada,BTC,2018-05-12,2018-05-24,stop,7055.02,6349.52,0.067563,-48.57
+todos los datos,R2 caída exagerada,ETH,2018-05-24,2018-05-28,stop,494.69,445.22,0.95924,-48.35
+todos los datos,R2 caída exagerada,ETH,2018-05-29,2018-06-13,stop,440.58,396.52,1.071096,-48.09
+todos los datos,R2 caída exagerada,BTC,2018-06-11,2018-06-22,stop,5759.01,5183.11,0.081996,-48.12
+todos los datos,R2 caída exagerada,ETH,2018-08-02,2018-08-07,stop,360.42,324.38,1.296219,-47.61
+todos los datos,R2 caída exagerada,ETH,2018-08-08,2018-08-10,stop,326.01,293.41,1.425868,-47.37
+todos los datos,R2 caída exagerada,BTC,2018-08-09,2018-08-24,regla,5420.0,5654.6,0.085519,19.12
+todos los datos,R2 caída exagerada,ETH,2018-08-11,2018-08-13,stop,291.46,262.31,1.586551,-47.12
+todos los datos,R2 caída exagerada,ETH,2018-08-14,2018-08-14,stop,249.57,224.61,1.84528,-46.93
+todos los datos,R2 caída exagerada,ETH,2018-09-06,2018-09-08,stop,196.11,176.5,2.339739,-46.76
+todos los datos,R2 caída exagerada,BTC,2018-10-12,2018-10-23,regla,5320.93,5592.3,0.085803,22.35
+todos los datos,R2 caída exagerada,ETH,2018-10-12,2018-10-29,regla,162.69,177.97,2.806132,41.92
+todos los datos,R2 caída exagerada,BTC,2018-11-15,2018-11-19,stop,4998.99,4499.09,0.09196,-46.84
+todos los datos,R2 caída exagerada,ETH,2018-11-16,2018-11-16,stop,157.59,141.83,2.914722,-46.81
+todos los datos,R2 caída exagerada,BTC,2018-11-21,2018-11-24,stop,3843.16,3458.84,0.118421,-46.38
+todos los datos,R2 caída exagerada,ETH,2018-11-22,2018-11-23,stop,118.61,106.75,3.844537,-46.47
+todos los datos,R2 caída exagerada,BTC,2018-11-25,2018-12-07,stop,3336.4,3002.76,0.135042,-45.91
+todos los datos,R2 caída exagerada,BTC,2019-01-30,2019-02-09,regla,2974.45,3188.74,0.150718,31.37
+todos los datos,R2 caída exagerada,ETH,2019-01-30,2019-02-09,regla,91.14,104.05,4.918587,62.54
+todos los datos,R2 caída exagerada,ETH,2019-04-26,2019-05-04,regla,136.78,147.01,3.311228,32.93
+todos los datos,R2 caída exagerada,ETH,2019-07-12,2019-07-14,stop,238.99,215.09,1.901861,-46.32
+todos los datos,R2 caída exagerada,ETH,2019-07-16,2019-07-16,stop,203.92,183.53,2.217797,-46.08
+todos los datos,R2 caída exagerada,BTC,2019-07-17,2019-08-02,regla,8421.1,9377.24,0.053436,50.14
+todos los datos,R2 caída exagerada,ETH,2019-08-15,2019-08-29,stop,167.63,150.87,2.699113,-46.1
+todos los datos,R2 caída exagerada,BTC,2019-09-24,2019-09-24,stop,8831.2,7948.08,0.050977,-45.87
+todos los datos,R2 caída exagerada,BTC,2019-10-24,2019-10-26,regla,6729.82,7810.3,0.06656,70.95
+todos los datos,R2 caída exagerada,ETH,2019-10-24,2019-10-26,regla,146.3,163.97,3.061634,53.15
+todos los datos,R2 caída exagerada,BTC,2019-11-16,2019-11-21,stop,7668.3,6901.47,0.059208,-46.27
+todos los datos,R2 caída exagerada,ETH,2019-11-20,2019-11-21,stop,158.78,142.9,2.853218,-46.16
+todos los datos,R2 caída exagerada,BTC,2019-11-22,2019-11-22,stop,6896.76,6207.08,0.065175,-45.8
+todos los datos,R2 caída exagerada,BTC,2019-11-25,2019-12-07,regla,6280.0,6825.01,0.071217,37.88
+todos los datos,R2 caída exagerada,BTC,2019-12-17,2019-12-23,regla,6182.2,6788.0,0.072645,43.07
+todos los datos,R2 caída exagerada,ETH,2019-12-17,2019-12-18,stop,119.08,107.17,3.771265,-45.76
+todos los datos,R2 caída exagerada,BTC,2020-02-26,2020-02-28,stop,8558.69,7702.82,0.052458,-45.75
+todos los datos,R2 caída exagerada,BTC,2020-03-09,2020-03-12,stop,7075.8,6368.22,0.063135,-45.52
+todos los datos,R2 caída exagerada,ETH,2020-03-14,2020-03-14,stop,122.82,110.54,3.619064,-45.29
+todos los datos,R2 caída exagerada,BTC,2020-06-28,2020-07-07,regla,8051.8,8247.65,0.054928,9.86
+todos los datos,R2 caída exagerada,ETH,2020-06-28,2020-07-07,regla,197.4,213.2,2.240371,34.48
+todos los datos,R2 caída exagerada,BTC,2020-08-26,2020-09-02,regla,9597.44,9995.0,0.046309,17.5
+todos los datos,R2 caída exagerada,BTC,2020-09-04,2020-09-16,regla,8637.57,9118.66,0.051554,23.89
+todos los datos,R2 caída exagerada,ETH,2020-09-06,2020-09-13,regla,283.57,327.78,1.569981,68.45
+todos los datos,R2 caída exagerada,ETH,2020-09-24,2020-10-10,regla,275.36,308.3,1.63363,52.86
+todos los datos,R2 caída exagerada,ETH,2021-02-24,2021-02-24,stop,1298.0,1168.2,0.348559,-46.1
+todos los datos,R2 caída exagerada,ETH,2021-02-26,2021-02-28,stop,1221.28,1099.15,0.368603,-45.87
+todos los datos,R2 caída exagerada,BTC,2021-04-22,2021-04-23,stop,44753.3,40277.97,0.010009,-45.64
+todos los datos,R2 caída exagerada,BTC,2021-05-16,2021-05-17,stop,38593.0,34733.7,0.011548,-45.41
+todos los datos,R2 caída exagerada,ETH,2021-05-20,2021-05-20,stop,2016.27,1814.64,0.219935,-45.19
+todos los datos,R2 caída exagerada,ETH,2021-05-22,2021-05-22,stop,2003.72,1803.35,0.220206,-44.96
+todos los datos,R2 caída exagerada,ETH,2021-06-20,2021-06-21,stop,1830.23,1647.21,0.239875,-44.74
+todos los datos,R2 caída exagerada,BTC,2021-06-22,2021-06-30,regla,26543.67,30166.0,0.016457,58.68
+todos los datos,R2 caída exagerada,ETH,2021-06-22,2021-07-01,regla,1583.17,1920.83,0.275908,92.2
+todos los datos,R2 caída exagerada,BTC,2021-07-17,2021-07-24,regla,26599.2,28537.8,0.016701,31.46
+todos los datos,R2 caída exagerada,BTC,2021-09-11,2021-09-16,regla,38004.3,40713.76,0.01173,30.86
+todos los datos,R2 caída exagerada,ETH,2021-09-21,2021-09-21,stop,2539.78,2285.8,0.176114,-45.58
+todos los datos,R2 caída exagerada,BTC,2021-09-22,2021-10-02,regla,34748.1,41464.7,0.012808,85.05
+todos los datos,R2 caída exagerada,BTC,2021-11-19,2021-12-04,stop,50105.85,45095.26,0.008966,-45.78
+todos los datos,R2 caída exagerada,ETH,2021-11-19,2021-11-26,regla,3519.58,4041.19,0.127631,65.61
+todos los datos,R2 caída exagerada,BTC,2021-12-05,2021-12-24,regla,43610.1,44873.0,0.010323,12.12
+todos los datos,R2 caída exagerada,ETH,2021-12-11,2021-12-24,regla,3449.53,3632.18,0.130227,22.86
+todos los datos,R2 caída exagerada,ETH,2021-12-30,2022-01-07,stop,3197.49,2877.74,0.141335,-46.05
+todos los datos,R2 caída exagerada,BTC,2022-01-06,2022-01-21,stop,38449.22,34604.3,0.011741,-46.0
+todos los datos,R2 caída exagerada,BTC,2022-01-22,2022-02-05,regla,32168.51,36321.83,0.013908,56.81
+todos los datos,R2 caída exagerada,ETH,2022-01-22,2022-01-22,stop,2266.06,2039.45,0.197426,-45.59
+todos los datos,R2 caída exagerada,BTC,2022-04-12,2022-04-29,regla,36347.0,37826.7,0.012324,17.32
+todos los datos,R2 caída exagerada,ETH,2022-05-01,2022-05-05,regla,2590.05,2768.48,0.173279,29.99
+todos los datos,R2 caída exagerada,BTC,2022-05-06,2022-05-09,stop,34691.7,31222.53,0.012979,-45.88
+todos los datos,R2 caída exagerada,ETH,2022-05-08,2022-05-09,stop,2500.0,2250.0,0.179831,-45.81
+todos los datos,R2 caída exagerada,ETH,2022-06-12,2022-06-13,stop,1457.51,1311.76,0.305846,-45.42
+todos los datos,R2 caída exagerada,BTC,2022-06-13,2022-06-13,stop,25314.1,22782.69,0.017554,-45.28
+todos los datos,R2 caída exagerada,ETH,2022-06-17,2022-06-18,stop,1012.45,911.21,0.435896,-44.97
+todos los datos,R2 caída exagerada,BTC,2022-06-19,2022-07-06,regla,18061.42,19631.1,0.024312,37.25
+todos los datos,R2 caída exagerada,BTC,2022-08-20,2022-09-09,regla,20759.14,19304.91,0.021241,-31.74
+todos los datos,R2 caída exagerada,ETH,2022-09-19,2022-10-06,regla,1332.4,1364.41,0.329771,9.67
+todos los datos,R2 caída exagerada,BTC,2022-11-09,2022-11-09,stop,18455.5,16609.95,0.023834,-44.82
+todos los datos,R2 caída exagerada,ETH,2022-11-10,2022-11-30,regla,1099.57,1177.74,0.39803,30.21
+todos los datos,R2 caída exagerada,ETH,2022-12-17,2023-01-04,regla,1102.24,1150.49,0.398411,18.33
+todos los datos,R2 caída exagerada,BTC,2022-12-20,2023-01-04,regla,15481.9,15796.0,0.02836,8.02
+todos los datos,R2 caída exagerada,BTC,2023-02-10,2023-02-16,regla,20300.0,22737.05,0.021696,51.94
+todos los datos,R2 caída exagerada,BTC,2023-03-10,2023-03-14,regla,19245.51,22168.9,0.023018,66.34
+todos los datos,R2 caída exagerada,ETH,2023-03-10,2023-03-14,regla,1357.89,1538.58,0.326215,58.0
+todos los datos,R2 caída exagerada,BTC,2023-06-06,2023-06-07,regla,24037.0,25449.0,0.018683,25.46
+todos los datos,R2 caída exagerada,ETH,2023-06-11,2023-06-22,regla,1634.71,1715.21,0.275483,21.25
+todos los datos,R2 caída exagerada,BTC,2023-06-15,2023-06-20,regla,23180.5,24565.4,0.019361,25.89
+todos los datos,R2 caída exagerada,BTC,2023-07-15,2023-08-02,regla,27053.17,26880.0,0.016732,-3.8
+todos los datos,R2 caída exagerada,ETH,2023-08-05,2023-08-09,regla,1660.75,1692.18,0.272444,7.65
+todos los datos,R2 caída exagerada,BTC,2023-08-18,2023-08-30,regla,24514.4,25467.9,0.018472,16.69
+todos los datos,R2 caída exagerada,ETH,2023-08-18,2023-08-30,regla,1547.9,1589.15,0.292535,11.15
+todos los datos,R2 caída exagerada,ETH,2023-09-12,2023-09-15,regla,1443.74,1528.93,0.314602,25.87
+todos los datos,R2 caída exagerada,ETH,2024-03-20,2024-04-01,regla,2906.24,3379.86,0.156722,73.24
+todos los datos,R2 caída exagerada,ETH,2024-04-14,2024-04-28,regla,2873.89,3044.91,0.159737,26.37
+todos los datos,R2 caída exagerada,BTC,2024-04-16,2024-04-23,regla,59769.15,62736.2,0.007687,21.86
+todos los datos,R2 caída exagerada,BTC,2024-05-02,2024-05-05,regla,54378.17,59389.3,0.008486,41.56
+todos los datos,R2 caída exagerada,ETH,2024-05-02,2024-05-18,regla,2769.65,2846.02,0.166595,11.79
+todos los datos,R2 caída exagerada,ETH,2024-06-12,2024-07-02,regla,3259.03,3202.19,0.142389,-9.01
+todos los datos,R2 caída exagerada,BTC,2024-06-25,2024-07-05,stop,56169.13,50552.22,0.008244,-47.19
+todos los datos,R2 caída exagerada,ETH,2024-07-04,2024-07-05,stop,3052.21,2746.99,0.151832,-47.22
+todos los datos,R2 caída exagerada,BTC,2024-07-08,2024-07-15,regla,51591.4,55876.94,0.008896,37.17
+todos los datos,R2 caída exagerada,BTC,2024-08-03,2024-08-05,stop,56352.63,50717.37,0.008177,-46.96
+todos los datos,R2 caída exagerada,ETH,2024-08-03,2024-08-04,stop,2738.65,2464.79,0.16825,-46.95
+todos los datos,R2 caída exagerada,ETH,2024-08-28,2024-09-06,stop,2202.02,1981.82,0.20717,-46.49
+todos los datos,R2 caída exagerada,BTC,2024-09-07,2024-09-14,regla,48768.11,54654.7,0.009308,53.83
+todos los datos,R2 caída exagerada,ETH,2024-09-07,2024-09-20,regla,2010.25,2208.45,0.225787,43.8
+todos los datos,R2 caída exagerada,ETH,2024-11-05,2024-11-07,regla,2203.79,2532.51,0.208142,67.43
+todos los datos,R2 caída exagerada,ETH,2024-12-20,2025-01-04,regla,3298.58,3500.0,0.140063,27.26
+todos los datos,R2 caída exagerada,ETH,2025-01-29,2025-02-01,regla,2951.15,3185.95,0.157006,35.9
+todos los datos,R2 caída exagerada,ETH,2025-02-03,2025-02-03,stop,2802.69,2522.42,0.165951,-47.39
+todos los datos,R2 caída exagerada,BTC,2025-02-05,2025-02-25,regla,94354.79,87510.53,0.004905,-34.46
+todos los datos,R2 caída exagerada,ETH,2025-02-07,2025-02-23,regla,2589.53,2641.78,0.178583,8.4
+todos los datos,R2 caída exagerada,ETH,2025-02-25,2025-02-26,stop,2403.37,2163.03,0.192024,-47.03
+todos los datos,R2 caída exagerada,ETH,2025-03-04,2025-03-09,stop,2049.25,1844.33,0.224081,-46.79
+todos los datos,R2 caída exagerada,BTC,2025-03-10,2025-03-20,regla,74334.78,79618.8,0.006147,31.53
+todos los datos,R2 caída exagerada,BTC,2025-04-07,2025-04-18,regla,71317.23,74695.5,0.006428,20.78
+todos los datos,R2 caída exagerada,ETH,2025-04-07,2025-04-07,stop,1437.52,1293.77,0.318901,-46.71
+todos los datos,R2 caída exagerada,BTC,2025-06-06,2025-06-10,regla,88710.67,96500.0,0.005154,39.19
+todos los datos,R2 caída exagerada,ETH,2025-06-06,2025-06-10,regla,2110.14,2345.89,0.216646,50.11
+todos los datos,R2 caída exagerada,ETH,2025-06-22,2025-07-03,regla,1994.97,2179.02,0.231361,41.62
+todos los datos,R2 caída exagerada,BTC,2025-08-02,2025-08-08,regla,97853.86,100621.83,0.004738,12.17
+todos los datos,R2 caída exagerada,BTC,2025-08-26,2025-09-10,regla,94862.62,95300.0,0.004893,1.21
+todos los datos,R2 caída exagerada,ETH,2025-09-26,2025-10-02,regla,3327.93,3706.28,0.139503,51.8
+todos los datos,R2 caída exagerada,ETH,2025-11-04,2025-11-04,stop,3128.07,2815.26,0.149229,-47.57
+todos los datos,R2 caída exagerada,BTC,2025-11-05,2025-11-17,stop,88400.1,79560.09,0.005254,-47.33
+todos los datos,R2 caída exagerada,BTC,2025-11-21,2025-12-03,regla,75034.4,78519.16,0.006159,20.52
+todos los datos,R2 caída exagerada,BTC,2025-12-16,2025-12-31,regla,73545.2,75238.87,0.006297,9.73
+todos los datos,R2 caída exagerada,ETH,2026-01-21,2026-01-30,stop,2504.24,2253.82,0.185136,-47.24
+todos los datos,R2 caída exagerada,BTC,2026-01-26,2026-01-31,stop,73018.25,65716.43,0.006333,-47.12
+todos los datos,R2 caída exagerada,BTC,2026-02-01,2026-02-05,stop,66591.41,59932.27,0.006893,-46.77
+todos los datos,R2 caída exagerada,ETH,2026-02-01,2026-02-02,stop,2074.39,1866.95,0.221257,-46.77
+todos los datos,R2 caída exagerada,BTC,2026-02-06,2026-02-26,regla,53381.2,57561.0,0.008512,34.64
+todos los datos,R2 caída exagerada,ETH,2026-02-06,2026-02-26,regla,1549.04,1741.19,0.293332,55.4
+todos los datos,R2 caída exagerada,ETH,2026-05-17,2026-05-28,stop,1877.87,1690.08,0.244332,-46.75
+todos los datos,R2 caída exagerada,BTC,2026-05-23,2026-06-02,stop,65073.78,58566.4,0.007032,-46.63
+todos los datos,R2 caída exagerada,ETH,2026-06-03,2026-06-05,stop,1598.89,1439.0,0.284098,-46.29
+todos los datos,R2 caída exagerada,BTC,2026-08-01,2026-08-09,regla,54514.09,56190.19,0.008291,12.98
+todos los datos,R2 caída exagerada,ETH,2026-10-09,2026-10-29,regla,2208.3,2113.0,0.204957,-20.42
+todos los datos,R2 caída exagerada,BTC,2026-10-30,2026-11-13,stop,69581.88,62623.69,0.00649,-46.02
+todos los datos,R2 caída exagerada,ETH,2026-10-30,2026-11-05,regla,2011.62,2156.1,0.224487,31.5
+todos los datos,R2 caída exagerada,ETH,2026-11-09,2026-11-13,stop,1906.94,1716.25,0.2372,-46.09
+todos los datos,R2 caída exagerada,ETH,2026-11-14,2026-11-14,stop,1751.67,1576.5,0.256116,-45.72
+todos los datos,R2 caída exagerada,BTC,2026-12-04,2026-12-04,stop,48821.4,43939.26,0.009143,-45.49
+todos los datos,R2 caída exagerada,ETH,2026-12-05,2026-12-05,stop,1307.57,1176.81,0.33968,-45.26
+desde feb 2018,T1 cruce de medias,BTC,2018-08-03,2018-08-08,stop,6510.2,5533.67,0.050578,-50.0
+desde feb 2018,T1 cruce de medias,ETH,2019-02-22,2019-07-29,regla,127.29,189.99,2.573855,160.56
+desde feb 2018,T1 cruce de medias,BTC,2019-02-27,2019-09-13,regla,3339.18,9435.71,0.097909,595.65
+desde feb 2018,T1 cruce de medias,ETH,2019-11-17,2019-11-22,regla,165.19,145.61,2.134064,-42.45
+desde feb 2018,T1 cruce de medias,BTC,2020-01-20,2020-03-09,stop,7852.46,6674.59,0.044716,-53.32
+desde feb 2018,T1 cruce de medias,ETH,2020-01-27,2020-03-12,stop,152.0,129.2,2.30946,-53.31
+desde feb 2018,T1 cruce de medias,ETH,2020-05-04,2021-06-21,regla,191.94,1891.16,1.811074,3073.64
+desde feb 2018,T1 cruce de medias,BTC,2020-05-07,2020-07-26,regla,8492.4,8335.7,0.04088,-7.09
+desde feb 2018,T1 cruce de medias,BTC,2020-07-29,2020-09-22,regla,9330.54,8868.1,0.037735,-18.14
+desde feb 2018,T1 cruce de medias,BTC,2020-09-27,2021-05-18,regla,9229.6,35818.78,0.038299,1016.62
+desde feb 2018,T1 cruce de medias,BTC,2021-08-10,2021-12-13,regla,39408.5,44290.7,0.012217,58.63
+desde feb 2018,T1 cruce de medias,ETH,2021-08-11,2021-09-21,stop,2680.82,2278.7,0.179516,-73.08
+desde feb 2018,T1 cruce de medias,BTC,2022-03-28,2022-04-11,stop,42650.1,36252.58,0.011278,-73.04
+desde feb 2018,T1 cruce de medias,ETH,2022-04-01,2022-05-06,stop,2968.49,2523.22,0.161835,-72.95
+desde feb 2018,T1 cruce de medias,ETH,2022-08-09,2022-08-27,stop,1743.87,1482.29,0.273062,-72.31
+desde feb 2018,T1 cruce de medias,ETH,2023-01-20,2023-06-18,regla,1431.79,1578.8,0.330917,47.65
+desde feb 2018,T1 cruce de medias,BTC,2023-01-21,2023-06-12,regla,20883.4,24124.1,0.022737,72.66
+desde feb 2018,T1 cruce de medias,BTC,2023-06-30,2023-08-17,stop,28013.5,23811.47,0.017055,-72.55
+desde feb 2018,T1 cruce de medias,ETH,2023-07-08,2023-07-26,regla,1706.95,1680.51,0.279778,-8.35
+desde feb 2018,T1 cruce de medias,ETH,2023-07-27,2023-08-03,regla,1689.9,1676.16,0.282042,-4.82
+desde feb 2018,T1 cruce de medias,BTC,2023-10-14,2024-05-17,regla,25573.51,60000.0,0.018572,637.77
+desde feb 2018,T1 cruce de medias,ETH,2023-11-01,2024-05-05,regla,1716.76,2897.57,0.279205,328.4
+desde feb 2018,T1 cruce de medias,BTC,2024-05-22,2024-06-24,stop,64441.2,54775.02,0.007864,-76.95
+desde feb 2018,T1 cruce de medias,ETH,2024-05-30,2024-07-04,stop,3483.73,2961.17,0.145318,-76.87
+desde feb 2018,T1 cruce de medias,BTC,2024-08-01,2024-08-05,stop,59725.1,50766.33,0.0084,-76.18
+desde feb 2018,T1 cruce de medias,BTC,2024-10-01,2025-02-21,regla,56874.6,93673.1,0.008777,321.66
+desde feb 2018,T1 cruce de medias,ETH,2024-11-01,2025-02-02,regla,2313.51,3014.69,0.216715,150.8
+desde feb 2018,T1 cruce de medias,BTC,2025-05-10,2025-09-06,regla,91472.6,94498.04,0.005627,15.98
+desde feb 2018,T1 cruce de medias,ETH,2025-05-19,2025-06-22,stop,2233.07,1898.11,0.230803,-78.26
+desde feb 2018,T1 cruce de medias,BTC,2025-09-22,2025-09-26,regla,98250.9,93512.2,0.005218,-25.73
+desde feb 2018,T1 cruce de medias,BTC,2025-10-04,2025-10-24,regla,104033.86,94736.9,0.00492,-46.72
+desde feb 2018,T1 cruce de medias,BTC,2026-04-25,2026-06-03,stop,66101.16,56185.99,0.00772,-77.49
+desde feb 2018,T1 cruce de medias,ETH,2026-04-25,2026-05-30,regla,1976.2,1725.87,0.258216,-65.6
+desde feb 2018,T1 cruce de medias,ETH,2026-08-09,2026-11-09,regla,1658.01,1906.19,0.304939,74.59
+desde feb 2018,T1 cruce de medias,BTC,2026-08-24,2026-11-15,regla,66515.1,58289.3,0.007669,-64.04
+desde feb 2018,T2 ruptura,BTC,2018-05-04,2018-05-12,regla,8099.28,7036.1,0.040655,-43.84
+desde feb 2018,T2 ruptura,ETH,2018-05-04,2018-05-11,stop,648.51,551.23,0.50772,-50.0
+desde feb 2018,T2 ruptura,BTC,2018-07-25,2018-08-04,stop,7188.14,6109.92,0.045378,-49.53
+desde feb 2018,T2 ruptura,BTC,2019-02-24,2019-06-10,regla,3631.01,6772.6,0.089383,279.88
+desde feb 2018,T2 ruptura,ETH,2019-02-24,2019-02-24,stop,139.0,118.15,2.334827,-49.28
+desde feb 2018,T2 ruptura,ETH,2019-04-03,2019-04-26,regla,146.97,136.75,2.212144,-23.24
+desde feb 2018,T2 ruptura,ETH,2019-05-15,2019-06-10,regla,194.33,205.0,1.710673,17.57
+desde feb 2018,T2 ruptura,BTC,2019-06-16,2019-07-15,regla,7895.8,9064.62,0.042042,48.43
+desde feb 2018,T2 ruptura,ETH,2019-06-18,2019-07-12,regla,244.37,238.64,1.36079,-8.45
+desde feb 2018,T2 ruptura,BTC,2020-01-15,2020-02-26,regla,7928.4,8555.7,0.042035,25.68
+desde feb 2018,T2 ruptura,ETH,2020-01-18,2020-03-01,regla,153.04,197.19,2.178528,95.42
+desde feb 2018,T2 ruptura,BTC,2020-05-03,2020-06-27,regla,8182.2,8166.5,0.041219,-1.32
+desde feb 2018,T2 ruptura,ETH,2020-05-29,2020-06-22,regla,198.54,203.53,1.701703,7.81
+desde feb 2018,T2 ruptura,ETH,2020-07-23,2020-09-04,regla,228.8,323.6,1.474978,139.01
+desde feb 2018,T2 ruptura,BTC,2020-07-29,2020-08-26,regla,9330.54,9590.1,0.036387,8.76
+desde feb 2018,T2 ruptura,BTC,2020-10-21,2021-01-28,regla,10083.73,25125.1,0.03395,509.46
+desde feb 2018,T2 ruptura,ETH,2020-11-06,2021-02-24,regla,352.88,1297.05,0.979951,923.62
+desde feb 2018,T2 ruptura,BTC,2021-02-09,2021-04-19,regla,38516.19,47133.16,0.010245,87.41
+desde feb 2018,T2 ruptura,ETH,2021-04-01,2021-05-20,regla,1636.12,2006.67,0.240464,88.23
+desde feb 2018,T2 ruptura,BTC,2021-07-28,2021-09-09,regla,33404.9,38983.26,0.011834,65.16
+desde feb 2018,T2 ruptura,ETH,2021-08-02,2021-09-21,regla,2157.32,2538.54,0.183276,69.01
+desde feb 2018,T2 ruptura,BTC,2021-10-07,2021-11-19,regla,47800.2,50105.5,0.008362,18.46
+desde feb 2018,T2 ruptura,ETH,2021-10-16,2021-11-19,regla,3328.1,3519.53,0.120538,22.25
+desde feb 2018,T2 ruptura,BTC,2022-03-02,2022-04-12,regla,39930.0,36335.06,0.010044,-36.87
+desde feb 2018,T2 ruptura,ETH,2022-03-27,2022-04-24,regla,2864.9,2719.58,0.140061,-21.14
+desde feb 2018,T2 ruptura,ETH,2022-08-06,2022-08-27,regla,1705.7,1514.43,0.234015,-45.51
+desde feb 2018,T2 ruptura,BTC,2022-08-13,2022-08-20,regla,23787.7,20746.8,0.016845,-51.97
+desde feb 2018,T2 ruptura,ETH,2023-01-11,2023-02-11,regla,1243.93,1417.59,0.318305,54.43
+desde feb 2018,T2 ruptura,BTC,2023-01-13,2023-02-10,regla,17367.58,20296.94,0.022834,66.03
+desde feb 2018,T2 ruptura,BTC,2023-02-16,2023-03-09,regla,22739.7,20565.5,0.017587,-39.0
+desde feb 2018,T2 ruptura,ETH,2023-02-16,2023-03-09,regla,1565.73,1452.01,0.255409,-29.82
+desde feb 2018,T2 ruptura,BTC,2023-03-17,2023-04-22,regla,23594.31,24798.5,0.016854,19.48
+desde feb 2018,T2 ruptura,ETH,2023-03-18,2023-04-25,regla,1677.63,1666.17,0.237712,-3.52
+desde feb 2018,T2 ruptura,BTC,2023-06-22,2023-07-15,regla,27276.06,27036.7,0.014598,-4.29
+desde feb 2018,T2 ruptura,ETH,2023-07-04,2023-07-23,regla,1791.13,1678.64,0.222634,-25.82
+desde feb 2018,T2 ruptura,BTC,2023-10-17,2024-01-15,regla,27012.99,38125.62,0.014703,162.44
+desde feb 2018,T2 ruptura,ETH,2023-10-24,2024-03-20,regla,1655.42,2905.55,0.241091,300.3
+desde feb 2018,T2 ruptura,BTC,2024-02-11,2024-04-16,regla,44138.8,59743.0,0.009236,143.17
+desde feb 2018,T2 ruptura,ETH,2024-05-22,2024-06-11,regla,3480.6,3403.43,0.119846,-10.07
+desde feb 2018,T2 ruptura,BTC,2024-09-27,2024-12-23,regla,58329.32,91182.16,0.007146,233.69
+desde feb 2018,T2 ruptura,ETH,2024-10-21,2024-11-05,regla,2525.24,2203.53,0.165525,-54.03
+desde feb 2018,T2 ruptura,ETH,2024-11-07,2024-12-20,regla,2534.33,3296.0,0.164867,124.61
+desde feb 2018,T2 ruptura,BTC,2025-01-19,2025-02-05,regla,101466.6,94329.8,0.004207,-30.84
+desde feb 2018,T2 ruptura,BTC,2025-05-02,2025-05-31,regla,85446.53,91712.8,0.004983,30.34
+desde feb 2018,T2 ruptura,ETH,2025-05-09,2025-06-06,regla,1965.0,2109.01,0.217224,30.4
+desde feb 2018,T2 ruptura,ETH,2025-06-11,2025-06-20,stop,2462.39,2093.03,0.173736,-64.96
+desde feb 2018,T2 ruptura,ETH,2025-07-11,2025-09-23,regla,2515.35,3560.06,0.169228,175.77
+desde feb 2018,T2 ruptura,BTC,2025-07-12,2025-08-02,regla,100108.55,97847.0,0.004252,-10.46
+desde feb 2018,T2 ruptura,BTC,2025-08-14,2025-08-20,regla,104946.6,96963.8,0.004133,-33.83
+desde feb 2018,T2 ruptura,BTC,2025-10-06,2025-10-17,regla,105048.9,92502.91,0.004093,-52.16
+desde feb 2018,T2 ruptura,BTC,2026-01-14,2026-01-26,regla,81908.2,73011.3,0.005229,-47.33
+desde feb 2018,T2 ruptura,ETH,2026-01-14,2026-01-21,regla,2855.43,2504.21,0.149982,-53.48
+desde feb 2018,T2 ruptura,BTC,2026-04-18,2026-05-23,regla,65551.9,65061.7,0.006483,-4.02
+desde feb 2018,T2 ruptura,ETH,2026-04-18,2026-05-16,regla,2057.32,1913.25,0.206553,-30.58
+desde feb 2018,T2 ruptura,BTC,2026-08-20,2026-09-16,regla,59341.5,65524.55,0.007142,43.27
+desde feb 2018,T2 ruptura,ETH,2026-08-20,2026-10-09,regla,1928.25,2206.54,0.219788,60.26
+desde feb 2018,T2 ruptura,BTC,2026-09-19,2026-10-17,regla,70345.74,72537.83,0.00608,12.46
+desde feb 2018,T3 impulso,BTC,2018-05-04,2018-05-12,stop,8099.28,6884.39,0.040655,-50.0
+desde feb 2018,T3 impulso,ETH,2018-05-07,2018-05-08,regla,659.2,631.21,0.499315,-14.62
+desde feb 2018,T3 impulso,ETH,2018-06-28,2018-07-12,regla,383.0,381.3,0.854163,-2.1
+desde feb 2018,T3 impulso,ETH,2019-02-19,2019-03-04,stop,127.98,108.78,2.555675,-49.67
+desde feb 2018,T3 impulso,BTC,2019-03-07,2019-03-21,regla,3407.07,3531.01,0.095519,11.18
+desde feb 2018,T3 impulso,BTC,2019-03-28,2019-09-21,regla,3576.6,9230.0,0.091094,513.83
+desde feb 2018,T3 impulso,ETH,2019-03-28,2019-08-13,regla,123.66,188.69,2.63462,170.51
+desde feb 2018,T3 impulso,BTC,2020-01-18,2020-01-24,regla,8021.24,7595.8,0.043427,-19.15
+desde feb 2018,T3 impulso,BTC,2020-02-07,2020-03-08,stop,8902.12,7566.8,0.039059,-52.8
+desde feb 2018,T3 impulso,ETH,2020-02-07,2020-03-09,stop,194.19,165.06,1.790509,-52.8
+desde feb 2018,T3 impulso,ETH,2020-03-20,2020-03-20,stop,128.83,109.51,2.671996,-52.27
+desde feb 2018,T3 impulso,ETH,2020-03-24,2020-03-29,regla,127.05,118.17,2.695884,-24.6
+desde feb 2018,T3 impulso,ETH,2020-04-05,2020-04-14,regla,133.99,143.61,2.550206,23.83
+desde feb 2018,T3 impulso,ETH,2020-04-19,2020-05-07,regla,172.81,184.48,1.981868,22.42
+desde feb 2018,T3 impulso,BTC,2020-05-31,2020-09-06,regla,8710.0,8599.3,0.039406,-5.04
+desde feb 2018,T3 impulso,ETH,2020-05-31,2020-06-01,regla,218.89,208.35,1.567973,-17.2
+desde feb 2018,T3 impulso,ETH,2020-06-07,2020-10-31,regla,214.66,328.35,1.595439,180.52
+desde feb 2018,T3 impulso,BTC,2020-09-17,2021-05-16,regla,9290.2,38517.81,0.037401,1091.35
+desde feb 2018,T3 impulso,ETH,2020-11-07,2021-07-02,regla,384.78,1779.85,0.9178,1278.41
+desde feb 2018,T3 impulso,ETH,2021-07-07,2021-07-11,regla,1964.1,1779.07,0.21713,-40.99
+desde feb 2018,T3 impulso,BTC,2021-08-16,2021-09-21,stop,39840.22,33864.19,0.010671,-64.55
+desde feb 2018,T3 impulso,ETH,2021-08-18,2022-01-07,regla,2572.43,3016.66,0.165023,72.39
+desde feb 2018,T3 impulso,BTC,2021-12-07,2021-12-18,regla,44810.0,41068.76,0.009595,-36.72
+desde feb 2018,T3 impulso,BTC,2021-12-20,2022-01-01,regla,41525.3,40650.2,0.010277,-9.84
+desde feb 2018,T3 impulso,BTC,2022-04-22,2022-05-06,regla,37369.97,34668.5,0.011342,-31.46
+desde feb 2018,T3 impulso,ETH,2022-04-22,2022-05-06,regla,2755.56,2606.69,0.153808,-23.72
+desde feb 2018,T3 impulso,ETH,2022-09-10,2022-09-16,stop,1710.91,1454.27,0.246667,-64.08
+desde feb 2018,T3 impulso,ETH,2023-01-18,2023-01-25,regla,1452.1,1427.73,0.289177,-7.88
+desde feb 2018,T3 impulso,BTC,2023-02-07,2023-06-15,regla,21220.2,23179.0,0.019776,37.86
+desde feb 2018,T3 impulso,ETH,2023-02-07,2023-06-15,regla,1505.01,1522.55,0.278829,4.05
+desde feb 2018,T3 impulso,BTC,2023-06-24,2023-07-11,regla,28173.31,27636.32,0.014944,-8.86
+desde feb 2018,T3 impulso,BTC,2023-10-24,2024-06-03,regla,31006.9,62428.48,0.013569,425.1
+desde feb 2018,T3 impulso,ETH,2023-11-10,2024-06-05,regla,1990.13,3499.47,0.212177,319.08
+desde feb 2018,T3 impulso,ETH,2024-06-18,2024-06-24,regla,3268.94,3198.48,0.136205,-10.48
+desde feb 2018,T3 impulso,ETH,2024-07-16,2024-07-26,regla,3202.02,2925.86,0.138944,-39.22
+desde feb 2018,T3 impulso,BTC,2024-07-31,2024-08-03,regla,61187.9,56325.5,0.00725,-36.1
+desde feb 2018,T3 impulso,BTC,2024-10-30,2025-02-20,regla,67148.64,92670.8,0.006589,167.1
+desde feb 2018,T3 impulso,ETH,2024-11-08,2025-02-03,stop,2683.18,2280.7,0.165136,-67.28
+desde feb 2018,T3 impulso,BTC,2025-05-27,2025-08-21,regla,96136.8,98042.63,0.004636,7.94
+desde feb 2018,T3 impulso,ETH,2025-06-03,2025-06-21,stop,2278.88,1937.05,0.195332,-67.59
+desde feb 2018,T3 impulso,ETH,2025-06-25,2025-11-05,regla,2109.58,2860.1,0.209868,156.47
+desde feb 2018,T3 impulso,BTC,2025-09-19,2025-10-11,regla,99345.8,98226.25,0.004591,-6.05
+desde feb 2018,T3 impulso,BTC,2026-05-06,2026-06-02,stop,69077.7,58716.04,0.006496,-68.13
+desde feb 2018,T3 impulso,ETH,2026-05-06,2026-05-28,stop,2015.64,1713.29,0.2226,-68.13
+desde feb 2018,T3 impulso,ETH,2026-08-21,2026-11-14,stop,1991.66,1692.91,0.223035,-67.45
+desde feb 2018,T3 impulso,BTC,2026-09-01,2026-11-15,stop,67629.8,57485.33,0.006582,-67.6
+desde feb 2018,R1 caída en tendencia alcista,ETH,2019-04-26,2019-05-03,regla,136.78,142.07,3.587346,17.98
+desde feb 2018,R1 caída en tendencia alcista,BTC,2019-07-02,2019-07-04,regla,9374.2,10608.38,0.052437,63.67
+desde feb 2018,R1 caída en tendencia alcista,ETH,2019-07-02,2019-07-08,regla,260.36,273.0,1.887906,22.86
+desde feb 2018,R1 caída en tendencia alcista,ETH,2019-07-13,2019-07-14,stop,244.9,220.41,2.02452,-50.52
+desde feb 2018,R1 caída en tendencia alcista,BTC,2019-07-16,2019-07-16,stop,9653.67,8688.3,0.051102,-50.27
+desde feb 2018,R1 caída en tendencia alcista,ETH,2019-08-11,2019-08-14,stop,184.15,165.74,2.66554,-50.02
+desde feb 2018,R1 caída en tendencia alcista,BTC,2019-08-15,2019-08-20,regla,9005.0,9855.57,0.054237,45.11
+desde feb 2018,R1 caída en tendencia alcista,BTC,2019-09-26,2019-10-06,regla,7722.06,7420.1,0.063535,-20.15
+desde feb 2018,R1 caída en tendencia alcista,ETH,2020-02-27,2020-03-07,regla,205.72,217.78,2.380078,27.7
+desde feb 2018,R1 caída en tendencia alcista,BTC,2020-02-28,2020-03-06,regla,8023.85,8082.3,0.061045,2.58
+desde feb 2018,R1 caída en tendencia alcista,ETH,2020-03-11,2020-03-12,stop,177.44,159.7,2.767784,-50.04
+desde feb 2018,R1 caída en tendencia alcista,BTC,2020-05-13,2020-05-14,regla,8146.9,8614.32,0.059981,27.03
+desde feb 2018,R1 caída en tendencia alcista,ETH,2020-05-13,2020-05-15,regla,175.43,187.71,2.785362,33.19
+desde feb 2018,R1 caída en tendencia alcista,BTC,2020-05-25,2020-05-29,regla,8008.0,8629.29,0.06139,37.12
+desde feb 2018,R1 caída en tendencia alcista,BTC,2020-09-04,2020-09-13,regla,8637.57,8827.77,0.057127,9.87
+desde feb 2018,R1 caída en tendencia alcista,ETH,2020-09-06,2020-09-12,regla,283.57,316.25,1.739672,55.81
+desde feb 2018,R1 caída en tendencia alcista,ETH,2020-09-23,2020-09-28,regla,294.31,307.28,1.687537,20.87
+desde feb 2018,R1 caída en tendencia alcista,ETH,2020-11-29,2020-11-30,regla,450.32,481.58,1.105177,33.52
+desde feb 2018,R1 caída en tendencia alcista,BTC,2021-01-13,2021-01-14,regla,27915.8,30726.1,0.017887,49.22
+desde feb 2018,R1 caída en tendencia alcista,ETH,2021-01-13,2021-01-15,regla,860.84,1011.57,0.580019,86.34
+desde feb 2018,R1 caída en tendencia alcista,BTC,2021-01-22,2021-01-29,regla,25383.5,27520.4,0.019933,41.54
+desde feb 2018,R1 caída en tendencia alcista,ETH,2021-01-22,2021-01-25,regla,914.28,1144.38,0.553391,126.2
+desde feb 2018,R1 caída en tendencia alcista,ETH,2021-02-24,2021-02-24,stop,1298.0,1168.2,0.396155,-52.4
+desde feb 2018,R1 caída en tendencia alcista,BTC,2021-02-25,2021-02-26,stop,40907.5,36816.75,0.012507,-52.14
+desde feb 2018,R1 caída en tendencia alcista,ETH,2021-03-25,2021-03-28,regla,1341.64,1451.73,0.379446,40.71
+desde feb 2018,R1 caída en tendencia alcista,BTC,2021-03-26,2021-03-28,regla,43659.3,47319.3,0.011663,41.63
+desde feb 2018,R1 caída en tendencia alcista,BTC,2021-04-19,2021-04-22,stop,47168.2,42451.38,0.010879,-52.29
+desde feb 2018,R1 caída en tendencia alcista,ETH,2021-04-20,2021-04-21,regla,1801.34,1938.39,0.284599,37.94
+desde feb 2018,R1 caída en tendencia alcista,BTC,2021-05-13,2021-05-16,stop,41067.62,36960.86,0.012477,-52.22
+desde feb 2018,R1 caída en tendencia alcista,ETH,2021-05-17,2021-05-17,stop,2947.78,2653.0,0.172962,-51.95
+desde feb 2018,R1 caída en tendencia alcista,BTC,2021-05-21,2021-05-21,stop,33336.7,30003.03,0.015218,-51.69
+desde feb 2018,R1 caída en tendencia alcista,ETH,2021-05-30,2021-06-01,regla,1876.55,2213.33,0.268988,89.49
+desde feb 2018,R1 caída en tendencia alcista,ETH,2021-06-09,2021-06-15,regla,2063.01,2130.36,0.246804,15.59
+desde feb 2018,R1 caída en tendencia alcista,ETH,2021-06-20,2021-06-21,stop,1830.23,1647.21,0.278612,-51.96
+desde feb 2018,R1 caída en tendencia alcista,ETH,2021-06-22,2021-06-29,regla,1583.17,1746.07,0.320481,51.14
+desde feb 2018,R1 caída en tendencia alcista,ETH,2021-07-13,2021-07-19,stop,1713.73,1542.36,0.297529,-51.96
+desde feb 2018,R1 caída en tendencia alcista,ETH,2021-09-09,2021-09-13,stop,2962.25,2666.03,0.171267,-51.7
+desde feb 2018,R1 caída en tendencia alcista,ETH,2021-09-21,2021-09-21,stop,2539.78,2285.8,0.198757,-51.44
+desde feb 2018,R1 caída en tendencia alcista,ETH,2021-09-25,2021-10-01,regla,2501.82,2592.26,0.200764,17.13
+desde feb 2018,R1 caída en tendencia alcista,BTC,2021-11-19,2021-11-26,regla,50105.85,52619.4,0.010041,24.21
+desde feb 2018,R1 caída en tendencia alcista,ETH,2021-11-19,2021-11-21,regla,3519.58,3920.04,0.14294,56.18
+desde feb 2018,R1 caída en tendencia alcista,BTC,2021-12-05,2021-12-13,regla,43610.1,44290.7,0.011627,6.89
+desde feb 2018,R1 caída en tendencia alcista,ETH,2021-12-14,2021-12-19,regla,3355.31,3523.92,0.151222,24.46
+desde feb 2018,R1 caída en tendencia alcista,ETH,2021-12-30,2022-01-07,stop,3197.49,2877.74,0.159062,-51.83
+desde feb 2018,R1 caída en tendencia alcista,BTC,2023-04-22,2023-04-28,regla,24804.7,26729.3,0.020402,38.21
+desde feb 2018,R1 caída en tendencia alcista,ETH,2023-04-22,2023-04-29,regla,1681.81,1716.89,0.300884,9.53
+desde feb 2018,R1 caída en tendencia alcista,ETH,2023-06-15,2023-06-20,regla,1523.04,1588.73,0.333804,20.89
+desde feb 2018,R1 caída en tendencia alcista,ETH,2024-01-25,2024-01-30,regla,2054.53,2138.86,0.247951,19.87
+desde feb 2018,R1 caída en tendencia alcista,ETH,2024-03-17,2024-03-19,stop,3235.0,2911.5,0.157774,-52.01
+desde feb 2018,R1 caída en tendencia alcista,BTC,2024-03-20,2024-03-25,regla,57002.05,62194.73,0.008909,45.2
+desde feb 2018,R1 caída en tendencia alcista,ETH,2024-04-14,2024-04-21,regla,2873.89,2967.39,0.177482,15.56
+desde feb 2018,R1 caída en tendencia alcista,ETH,2024-12-20,2024-12-30,regla,3298.58,3210.28,0.154863,-14.68
+desde feb 2018,R1 caída en tendencia alcista,ETH,2025-01-10,2025-01-16,regla,3131.49,3349.74,0.162896,34.5
+desde feb 2018,R1 caída en tendencia alcista,BTC,2025-02-27,2025-03-03,regla,80187.24,90598.2,0.006383,65.36
+desde feb 2018,R1 caída en tendencia alcista,BTC,2025-03-08,2025-03-10,stop,80102.84,72092.56,0.006429,-52.48
+desde feb 2018,R1 caída en tendencia alcista,ETH,2025-08-03,2025-08-05,regla,2930.83,3210.99,0.174842,47.91
+desde feb 2018,R1 caída en tendencia alcista,ETH,2025-08-20,2025-08-23,regla,3503.58,4100.1,0.14693,86.53
+desde feb 2018,R1 caída en tendencia alcista,ETH,2025-09-26,2025-09-30,regla,3327.93,3593.46,0.155961,40.33
+desde feb 2018,R1 caída en tendencia alcista,ETH,2025-10-11,2025-10-21,regla,3339.83,3418.04,0.155998,11.15
+desde feb 2018,R1 caída en tendencia alcista,ETH,2025-11-06,2025-11-10,regla,2979.42,3099.36,0.175052,19.93
+desde feb 2018,R1 caída en tendencia alcista,ETH,2026-11-10,2026-11-14,stop,1900.63,1710.57,0.274925,-53.25
+desde feb 2018,R2 caída exagerada,ETH,2018-03-08,2018-03-09,stop,608.8,547.92,0.805974,-50.0
+desde feb 2018,R2 caída exagerada,BTC,2018-03-09,2018-03-09,stop,7549.0,6794.1,0.064795,-49.84
+desde feb 2018,R2 caída exagerada,BTC,2018-03-11,2018-03-14,stop,7140.0,6426.0,0.068036,-49.5
+desde feb 2018,R2 caída exagerada,BTC,2018-03-15,2018-03-18,stop,6636.76,5973.08,0.072829,-49.25
+desde feb 2018,R2 caída exagerada,ETH,2018-03-15,2018-03-17,stop,496.72,447.05,0.973034,-49.25
+desde feb 2018,R2 caída exagerada,BTC,2018-03-30,2018-04-13,regla,5749.1,6423.0,0.083233,55.08
+desde feb 2018,R2 caída exagerada,ETH,2018-03-30,2018-04-12,regla,311.2,347.32,1.537572,54.52
+desde feb 2018,R2 caída exagerada,BTC,2018-05-12,2018-05-24,stop,7055.02,6349.52,0.068589,-49.31
+desde feb 2018,R2 caída exagerada,ETH,2018-05-24,2018-05-28,stop,494.69,445.22,0.973798,-49.09
+desde feb 2018,R2 caída exagerada,ETH,2018-05-29,2018-06-13,stop,440.58,396.52,1.087352,-48.82
+desde feb 2018,R2 caída exagerada,BTC,2018-06-11,2018-06-22,stop,5759.01,5183.11,0.083241,-48.85
+desde feb 2018,R2 caída exagerada,ETH,2018-08-02,2018-08-07,stop,360.42,324.38,1.315891,-48.33
+desde feb 2018,R2 caída exagerada,ETH,2018-08-08,2018-08-10,stop,326.01,293.41,1.447508,-48.09
+desde feb 2018,R2 caída exagerada,BTC,2018-08-09,2018-08-24,regla,5420.0,5654.6,0.086817,19.41
+desde feb 2018,R2 caída exagerada,ETH,2018-08-11,2018-08-13,stop,291.46,262.31,1.61063,-47.84
+desde feb 2018,R2 caída exagerada,ETH,2018-08-14,2018-08-14,stop,249.57,224.61,1.873286,-47.64
+desde feb 2018,R2 caída exagerada,ETH,2018-09-06,2018-09-08,stop,196.11,176.5,2.375248,-47.47
+desde feb 2018,R2 caída exagerada,BTC,2018-10-12,2018-10-23,regla,5320.93,5592.3,0.087105,22.69
+desde feb 2018,R2 caída exagerada,ETH,2018-10-12,2018-10-29,regla,162.69,177.97,2.848719,42.56
+desde feb 2018,R2 caída exagerada,BTC,2018-11-15,2018-11-19,stop,4998.99,4499.09,0.093355,-47.55
+desde feb 2018,R2 caída exagerada,ETH,2018-11-16,2018-11-16,stop,157.59,141.83,2.958958,-47.52
+desde feb 2018,R2 caída exagerada,BTC,2018-11-21,2018-11-24,stop,3843.16,3458.84,0.120218,-47.08
+desde feb 2018,R2 caída exagerada,ETH,2018-11-22,2018-11-23,stop,118.61,106.75,3.902885,-47.17
+desde feb 2018,R2 caída exagerada,BTC,2018-11-25,2018-12-07,stop,3336.4,3002.76,0.137092,-46.61
+desde feb 2018,R2 caída exagerada,BTC,2019-01-30,2019-02-09,regla,2974.45,3188.74,0.153005,31.84
+desde feb 2018,R2 caída exagerada,ETH,2019-01-30,2019-02-09,regla,91.14,104.05,4.993235,63.49
+desde feb 2018,R2 caída exagerada,ETH,2019-04-26,2019-05-04,regla,136.78,147.01,3.361482,33.43
+desde feb 2018,R2 caída exagerada,ETH,2019-07-12,2019-07-14,stop,238.99,215.09,1.930725,-47.02
+desde feb 2018,R2 caída exagerada,ETH,2019-07-16,2019-07-16,stop,203.92,183.53,2.251456,-46.78
+desde feb 2018,R2 caída exagerada,BTC,2019-07-17,2019-08-02,regla,8421.1,9377.24,0.054247,50.9
+desde feb 2018,R2 caída exagerada,ETH,2019-08-15,2019-08-29,stop,167.63,150.87,2.740076,-46.8
+desde feb 2018,R2 caída exagerada,BTC,2019-09-24,2019-09-24,stop,8831.2,7948.08,0.051751,-46.57
+desde feb 2018,R2 caída exagerada,BTC,2019-10-24,2019-10-26,regla,6729.82,7810.3,0.06757,72.03
+desde feb 2018,R2 caída exagerada,ETH,2019-10-24,2019-10-26,regla,146.3,163.97,3.108099,53.96
+desde feb 2018,R2 caída exagerada,BTC,2019-11-16,2019-11-21,stop,7668.3,6901.47,0.060107,-46.97
+desde feb 2018,R2 caída exagerada,ETH,2019-11-20,2019-11-21,stop,158.78,142.9,2.89652,-46.86
+desde feb 2018,R2 caída exagerada,BTC,2019-11-22,2019-11-22,stop,6896.76,6207.08,0.066164,-46.5
+desde feb 2018,R2 caída exagerada,BTC,2019-11-25,2019-12-07,regla,6280.0,6825.01,0.072298,38.46
+desde feb 2018,R2 caída exagerada,BTC,2019-12-17,2019-12-23,regla,6182.2,6788.0,0.073747,43.72
+desde feb 2018,R2 caída exagerada,ETH,2019-12-17,2019-12-18,stop,119.08,107.17,3.8285,-46.46
+desde feb 2018,R2 caída exagerada,BTC,2020-02-26,2020-02-28,stop,8558.69,7702.82,0.053254,-46.44
+desde feb 2018,R2 caída exagerada,BTC,2020-03-09,2020-03-12,stop,7075.8,6368.22,0.064093,-46.21
+desde feb 2018,R2 caída exagerada,ETH,2020-03-14,2020-03-14,stop,122.82,110.54,3.67399,-45.98
+desde feb 2018,R2 caída exagerada,BTC,2020-06-28,2020-07-07,regla,8051.8,8247.65,0.055762,10.01
+desde feb 2018,R2 caída exagerada,ETH,2020-06-28,2020-07-07,regla,197.4,213.2,2.274373,35.0
+desde feb 2018,R2 caída exagerada,BTC,2020-08-26,2020-09-02,regla,9597.44,9995.0,0.047012,17.77
+desde feb 2018,R2 caída exagerada,BTC,2020-09-04,2020-09-16,regla,8637.57,9118.66,0.052337,24.25
+desde feb 2018,R2 caída exagerada,ETH,2020-09-06,2020-09-13,regla,283.57,327.78,1.593808,69.49
+desde feb 2018,R2 caída exagerada,ETH,2020-09-24,2020-10-10,regla,275.36,308.3,1.658423,53.66
+desde feb 2018,R2 caída exagerada,ETH,2021-02-24,2021-02-24,stop,1298.0,1168.2,0.353849,-46.8
+desde feb 2018,R2 caída exagerada,ETH,2021-02-26,2021-02-28,stop,1221.28,1099.15,0.374197,-46.57
+desde feb 2018,R2 caída exagerada,BTC,2021-04-22,2021-04-23,stop,44753.3,40277.97,0.01016,-46.34
+desde feb 2018,R2 caída exagerada,BTC,2021-05-16,2021-05-17,stop,38593.0,34733.7,0.011723,-46.1
+desde feb 2018,R2 caída exagerada,ETH,2021-05-20,2021-05-20,stop,2016.27,1814.64,0.223273,-45.87
+desde feb 2018,R2 caída exagerada,ETH,2021-05-22,2021-05-22,stop,2003.72,1803.35,0.223548,-45.64
+desde feb 2018,R2 caída exagerada,ETH,2021-06-20,2021-06-21,stop,1830.23,1647.21,0.243515,-45.42
+desde feb 2018,R2 caída exagerada,BTC,2021-06-22,2021-06-30,regla,26543.67,30166.0,0.016707,59.57
+desde feb 2018,R2 caída exagerada,ETH,2021-06-22,2021-07-01,regla,1583.17,1920.83,0.280095,93.6
+desde feb 2018,R2 caída exagerada,BTC,2021-07-17,2021-07-24,regla,26599.2,28537.8,0.016954,31.93
+desde feb 2018,R2 caída exagerada,BTC,2021-09-11,2021-09-16,regla,38004.3,40713.76,0.011908,31.33
+desde feb 2018,R2 caída exagerada,ETH,2021-09-21,2021-09-21,stop,2539.78,2285.8,0.178787,-46.27
+desde feb 2018,R2 caída exagerada,BTC,2021-09-22,2021-10-02,regla,34748.1,41464.7,0.013002,86.34
+desde feb 2018,R2 caída exagerada,BTC,2021-11-19,2021-12-04,stop,50105.85,45095.26,0.009102,-46.47
+desde feb 2018,R2 caída exagerada,ETH,2021-11-19,2021-11-26,regla,3519.58,4041.19,0.129568,66.6
+desde feb 2018,R2 caída exagerada,BTC,2021-12-05,2021-12-24,regla,43610.1,44873.0,0.01048,12.31
+desde feb 2018,R2 caída exagerada,ETH,2021-12-11,2021-12-24,regla,3449.53,3632.18,0.132203,23.21
+desde feb 2018,R2 caída exagerada,ETH,2021-12-30,2022-01-07,stop,3197.49,2877.74,0.14348,-46.75
+desde feb 2018,R2 caída exagerada,BTC,2022-01-06,2022-01-21,stop,38449.22,34604.3,0.011919,-46.7
+desde feb 2018,R2 caída exagerada,BTC,2022-01-22,2022-02-05,regla,32168.51,36321.83,0.014119,57.67
+desde feb 2018,R2 caída exagerada,ETH,2022-01-22,2022-01-22,stop,2266.06,2039.45,0.200422,-46.28
+desde feb 2018,R2 caída exagerada,BTC,2022-04-12,2022-04-29,regla,36347.0,37826.7,0.012511,17.59
+desde feb 2018,R2 caída exagerada,ETH,2022-05-01,2022-05-05,regla,2590.05,2768.48,0.175909,30.44
+desde feb 2018,R2 caída exagerada,BTC,2022-05-06,2022-05-09,stop,34691.7,31222.53,0.013176,-46.58
+desde feb 2018,R2 caída exagerada,ETH,2022-05-08,2022-05-09,stop,2500.0,2250.0,0.18256,-46.51
+desde feb 2018,R2 caída exagerada,ETH,2022-06-12,2022-06-13,stop,1457.51,1311.76,0.310488,-46.11
+desde feb 2018,R2 caída exagerada,BTC,2022-06-13,2022-06-13,stop,25314.1,22782.69,0.017821,-45.97
+desde feb 2018,R2 caída exagerada,ETH,2022-06-17,2022-06-18,stop,1012.45,911.21,0.442512,-45.65
+desde feb 2018,R2 caída exagerada,BTC,2022-06-19,2022-07-06,regla,18061.42,19631.1,0.024681,37.81
+desde feb 2018,R2 caída exagerada,BTC,2022-08-20,2022-09-09,regla,20759.14,19304.91,0.021563,-32.22
+desde feb 2018,R2 caída exagerada,ETH,2022-09-19,2022-10-06,regla,1332.4,1364.41,0.334776,9.81
+desde feb 2018,R2 caída exagerada,BTC,2022-11-09,2022-11-09,stop,18455.5,16609.95,0.024195,-45.5
+desde feb 2018,R2 caída exagerada,ETH,2022-11-10,2022-11-30,regla,1099.57,1177.74,0.404071,30.67
+desde feb 2018,R2 caída exagerada,ETH,2022-12-17,2023-01-04,regla,1102.24,1150.49,0.404457,18.6
+desde feb 2018,R2 caída exagerada,BTC,2022-12-20,2023-01-04,regla,15481.9,15796.0,0.028791,8.14
+desde feb 2018,R2 caída exagerada,BTC,2023-02-10,2023-02-16,regla,20300.0,22737.05,0.022026,52.73
+desde feb 2018,R2 caída exagerada,BTC,2023-03-10,2023-03-14,regla,19245.51,22168.9,0.023367,67.34
+desde feb 2018,R2 caída exagerada,ETH,2023-03-10,2023-03-14,regla,1357.89,1538.58,0.331166,58.88
+desde feb 2018,R2 caída exagerada,BTC,2023-06-06,2023-06-07,regla,24037.0,25449.0,0.018967,25.84
+desde feb 2018,R2 caída exagerada,ETH,2023-06-11,2023-06-22,regla,1634.71,1715.21,0.279664,21.58
+desde feb 2018,R2 caída exagerada,BTC,2023-06-15,2023-06-20,regla,23180.5,24565.4,0.019655,26.28
+desde feb 2018,R2 caída exagerada,BTC,2023-07-15,2023-08-02,regla,27053.17,26880.0,0.016986,-3.86
+desde feb 2018,R2 caída exagerada,ETH,2023-08-05,2023-08-09,regla,1660.75,1692.18,0.276579,7.77
+desde feb 2018,R2 caída exagerada,BTC,2023-08-18,2023-08-30,regla,24514.4,25467.9,0.018753,16.94
+desde feb 2018,R2 caída exagerada,ETH,2023-08-18,2023-08-30,regla,1547.9,1589.15,0.296975,11.32
+desde feb 2018,R2 caída exagerada,ETH,2023-09-12,2023-09-15,regla,1443.74,1528.93,0.319377,26.26
+desde feb 2018,R2 caída exagerada,ETH,2024-03-20,2024-04-01,regla,2906.24,3379.86,0.159101,74.35
+desde feb 2018,R2 caída exagerada,ETH,2024-04-14,2024-04-28,regla,2873.89,3044.91,0.162161,26.77
+desde feb 2018,R2 caída exagerada,BTC,2024-04-16,2024-04-23,regla,59769.15,62736.2,0.007803,22.2
+desde feb 2018,R2 caída exagerada,BTC,2024-05-02,2024-05-05,regla,54378.17,59389.3,0.008614,42.19
+desde feb 2018,R2 caída exagerada,ETH,2024-05-02,2024-05-18,regla,2769.65,2846.02,0.169124,11.97
+desde feb 2018,R2 caída exagerada,ETH,2024-06-12,2024-07-02,regla,3259.03,3202.19,0.14455,-9.15
+desde feb 2018,R2 caída exagerada,BTC,2024-06-25,2024-07-05,stop,56169.13,50552.22,0.008369,-47.9
+desde feb 2018,R2 caída exagerada,ETH,2024-07-04,2024-07-05,stop,3052.21,2746.99,0.154136,-47.94
+desde feb 2018,R2 caída exagerada,BTC,2024-07-08,2024-07-15,regla,51591.4,55876.94,0.009031,37.73
+desde feb 2018,R2 caída exagerada,BTC,2024-08-03,2024-08-05,stop,56352.63,50717.37,0.008301,-47.67
+desde feb 2018,R2 caída exagerada,ETH,2024-08-03,2024-08-04,stop,2738.65,2464.79,0.170803,-47.67
+desde feb 2018,R2 caída exagerada,ETH,2024-08-28,2024-09-06,stop,2202.02,1981.82,0.210314,-47.19
+desde feb 2018,R2 caída exagerada,BTC,2024-09-07,2024-09-14,regla,48768.11,54654.7,0.009449,54.64
+desde feb 2018,R2 caída exagerada,ETH,2024-09-07,2024-09-20,regla,2010.25,2208.45,0.229214,44.46
+desde feb 2018,R2 caída exagerada,ETH,2024-11-05,2024-11-07,regla,2203.79,2532.51,0.211301,68.46
+desde feb 2018,R2 caída exagerada,ETH,2024-12-20,2025-01-04,regla,3298.58,3500.0,0.142189,27.67
+desde feb 2018,R2 caída exagerada,ETH,2025-01-29,2025-02-01,regla,2951.15,3185.95,0.159389,36.45
+desde feb 2018,R2 caída exagerada,ETH,2025-02-03,2025-02-03,stop,2802.69,2522.42,0.16847,-48.11
+desde feb 2018,R2 caída exagerada,BTC,2025-02-05,2025-02-25,regla,94354.79,87510.53,0.004979,-34.98
+desde feb 2018,R2 caída exagerada,ETH,2025-02-07,2025-02-23,regla,2589.53,2641.78,0.181294,8.52
+desde feb 2018,R2 caída exagerada,ETH,2025-02-25,2025-02-26,stop,2403.37,2163.03,0.194938,-47.74
+desde feb 2018,R2 caída exagerada,ETH,2025-03-04,2025-03-09,stop,2049.25,1844.33,0.227481,-47.5
+desde feb 2018,R2 caída exagerada,BTC,2025-03-10,2025-03-20,regla,74334.78,79618.8,0.00624,32.01
+desde feb 2018,R2 caída exagerada,BTC,2025-04-07,2025-04-18,regla,71317.23,74695.5,0.006526,21.09
+desde feb 2018,R2 caída exagerada,ETH,2025-04-07,2025-04-07,stop,1437.52,1293.77,0.32374,-47.42
+desde feb 2018,R2 caída exagerada,BTC,2025-06-06,2025-06-10,regla,88710.67,96500.0,0.005232,39.78
+desde feb 2018,R2 caída exagerada,ETH,2025-06-06,2025-06-10,regla,2110.14,2345.89,0.219934,50.87
+desde feb 2018,R2 caída exagerada,ETH,2025-06-22,2025-07-03,regla,1994.97,2179.02,0.234872,42.25
+desde feb 2018,R2 caída exagerada,BTC,2025-08-02,2025-08-08,regla,97853.86,100621.83,0.00481,12.36
+desde feb 2018,R2 caída exagerada,BTC,2025-08-26,2025-09-10,regla,94862.62,95300.0,0.004968,1.23
+desde feb 2018,R2 caída exagerada,ETH,2025-09-26,2025-10-02,regla,3327.93,3706.28,0.14162,52.59
+desde feb 2018,R2 caída exagerada,ETH,2025-11-04,2025-11-04,stop,3128.07,2815.26,0.151494,-48.29
+desde feb 2018,R2 caída exagerada,BTC,2025-11-05,2025-11-17,stop,88400.1,79560.09,0.005334,-48.05
+desde feb 2018,R2 caída exagerada,BTC,2025-11-21,2025-12-03,regla,75034.4,78519.16,0.006253,20.83
+desde feb 2018,R2 caída exagerada,BTC,2025-12-16,2025-12-31,regla,73545.2,75238.87,0.006393,9.88
+desde feb 2018,R2 caída exagerada,ETH,2026-01-21,2026-01-30,stop,2504.24,2253.82,0.187946,-47.96
+desde feb 2018,R2 caída exagerada,BTC,2026-01-26,2026-01-31,stop,73018.25,65716.43,0.006429,-47.84
+desde feb 2018,R2 caída exagerada,BTC,2026-02-01,2026-02-05,stop,66591.41,59932.27,0.006997,-47.48
+desde feb 2018,R2 caída exagerada,ETH,2026-02-01,2026-02-02,stop,2074.39,1866.95,0.224615,-47.48
+desde feb 2018,R2 caída exagerada,BTC,2026-02-06,2026-02-26,regla,53381.2,57561.0,0.008642,35.16
+desde feb 2018,R2 caída exagerada,ETH,2026-02-06,2026-02-26,regla,1549.04,1741.19,0.297784,56.24
+desde feb 2018,R2 caída exagerada,ETH,2026-05-17,2026-05-28,stop,1877.87,1690.08,0.24804,-47.46
+desde feb 2018,R2 caída exagerada,BTC,2026-05-23,2026-06-02,stop,65073.78,58566.4,0.007139,-47.34
+desde feb 2018,R2 caída exagerada,ETH,2026-06-03,2026-06-05,stop,1598.89,1439.0,0.288409,-46.99
+desde feb 2018,R2 caída exagerada,BTC,2026-08-01,2026-08-09,regla,54514.09,56190.19,0.008417,13.18
+desde feb 2018,R2 caída exagerada,ETH,2026-10-09,2026-10-29,regla,2208.3,2113.0,0.208068,-20.73
+desde feb 2018,R2 caída exagerada,BTC,2026-10-30,2026-11-13,stop,69581.88,62623.69,0.006589,-46.72
+desde feb 2018,R2 caída exagerada,ETH,2026-10-30,2026-11-05,regla,2011.62,2156.1,0.227894,31.98
+desde feb 2018,R2 caída exagerada,ETH,2026-11-09,2026-11-13,stop,1906.94,1716.25,0.2408,-46.79
+desde feb 2018,R2 caída exagerada,ETH,2026-11-14,2026-11-14,stop,1751.67,1576.5,0.260003,-46.41
+desde feb 2018,R2 caída exagerada,BTC,2026-12-04,2026-12-04,stop,48821.4,43939.26,0.009282,-46.18
+desde feb 2018,R2 caída exagerada,ETH,2026-12-05,2026-12-05,stop,1307.57,1176.81,0.344835,-45.95

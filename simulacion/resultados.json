@@ -1,0 +1,371 @@
+{
+ "todos los datos": {
+  "aguantar_100": {
+   "ganancia": 18331.35666042148,
+   "peor_caida": 0.8771089671487646
+  },
+  "reglas": {
+   "T1 cruce de medias": {
+    "ganancia": 5211.840239701965,
+    "operaciones": 37,
+    "aciertos": 13,
+    "por_moneda": {
+     "BTC": 2006.9589843700662,
+     "ETH": 3204.881255331896
+    },
+    "stops": 15,
+    "peor_operacion": -77.48116876097478,
+    "peor_operacion_vs_riesgo": 1.0000000000000007,
+    "comisiones": 37.81084856016824,
+    "peor_caida": 0.19788499713244234,
+    "invertido_medio": 696.4555000443758,
+    "invertido_max": 7937.205623581938,
+    "mitades": [
+     4317.226227973086,
+     894.6140117288796
+    ],
+    "corte": "2022-06-28",
+    "aguantar_igual": 499.7523276173346,
+    "aguantar_igual_caida": 0.10718783050946734,
+    "azar_superadas": 0.982,
+    "azar_mediana": 1226.195316426458,
+    "azar_98": 5055.690649217456,
+    "dias_media": 80.62162162162163,
+    "dias_media_azar": 48.87183783783784,
+    "condiciones": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "T2 ruptura": {
+    "ganancia": 2987.385107574837,
+    "operaciones": 57,
+    "aciertos": 30,
+    "por_moneda": {
+     "BTC": 1348.6090929216605,
+     "ETH": 1638.7760146531696
+    },
+    "stops": 4,
+    "peor_operacion": -64.96230953171433,
+    "peor_operacion_vs_riesgo": 1.0000000000000002,
+    "comisiones": 47.2510656419225,
+    "peor_caida": 0.03289580463579589,
+    "invertido_medio": 316.1324136098848,
+    "invertido_max": 2122.5418787738163,
+    "mitades": [
+     2122.4610794607233,
+     864.9240281141138
+    ],
+    "corte": "2022-06-28",
+    "aguantar_igual": 226.84566282664062,
+    "aguantar_igual_caida": 0.05269678160485092,
+    "azar_superadas": 0.998,
+    "azar_mediana": 766.4021761850053,
+    "azar_98": 2362.7975862101607,
+    "dias_media": 37.35087719298246,
+    "dias_media_azar": 26.774298245614034,
+    "condiciones": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "T3 impulso": {
+    "ganancia": 3355.6053236123716,
+    "operaciones": 46,
+    "aciertos": 16,
+    "por_moneda": {
+     "BTC": 1798.0393269514445,
+     "ETH": 1557.5659966609228
+    },
+    "stops": 13,
+    "peor_operacion": -68.1346160485286,
+    "peor_operacion_vs_riesgo": 1.0000000000000002,
+    "comisiones": 39.705903720523025,
+    "peor_caida": 0.14403624339612497,
+    "invertido_medio": 548.6345740924194,
+    "invertido_max": 4903.198021183109,
+    "mitades": [
+     2816.87642475497,
+     538.7288988574019
+    ],
+    "corte": "2022-06-28",
+    "aguantar_igual": 393.6811546416988,
+    "aguantar_igual_caida": 0.0870324361524063,
+    "azar_superadas": 0.978,
+    "azar_mediana": 1198.5989896552448,
+    "azar_98": 3382.7428027026103,
+    "dias_media": 61.391304347826086,
+    "dias_media_azar": 37.28471739130435,
+    "condiciones": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "R1 caída en tendencia alcista": {
+    "ganancia": 595.9452409437072,
+    "operaciones": 61,
+    "aciertos": 41,
+    "por_moneda": {
+     "BTC": 166.41008255575244,
+     "ETH": 429.53515838795687
+    },
+    "stops": 18,
+    "peor_operacion": -53.24595598464168,
+    "peor_operacion_vs_riesgo": 1.0000000000000007,
+    "comisiones": 62.1890438123555,
+    "peor_caida": 0.026461935747870036,
+    "invertido_medio": 39.54135938649493,
+    "invertido_max": 1162.1789519877584,
+    "mitades": [
+     313.393816772179,
+     282.5514241715282
+    ],
+    "corte": "2022-06-28",
+    "aguantar_igual": 28.37350898843542,
+    "aguantar_igual_caida": 0.007015118369469664,
+    "azar_superadas": 0.935,
+    "azar_mediana": 61.31386035688578,
+    "azar_98": 802.5121008843,
+    "dias_media": 4.147540983606557,
+    "dias_media_azar": 5.080688524590164,
+    "condiciones": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "R2 caída exagerada": {
+    "ganancia": -993.3655282949403,
+    "operaciones": 150,
+    "aciertos": 71,
+    "por_moneda": {
+     "BTC": -232.0679229210904,
+     "ETH": -761.2976053738519
+    },
+    "stops": 74,
+    "peor_operacion": -49.999999999999886,
+    "peor_operacion_vs_riesgo": 1.0000000000000002,
+    "comisiones": 135.64451388861653,
+    "peor_caida": 0.11160070365650188,
+    "invertido_medio": 152.28407314734056,
+    "invertido_max": 1025.9871972968267,
+    "mitades": [
+     -1014.265002004393,
+     20.89947370945265
+    ],
+    "corte": "2022-06-28",
+    "aguantar_igual": 109.27377270993304,
+    "aguantar_igual_caida": 0.026326915863705613,
+    "azar_superadas": 0.005,
+    "azar_mediana": 766.4592152399555,
+    "azar_98": 2498.782501678654,
+    "dias_media": 7.193333333333333,
+    "dias_media_azar": 10.449846666666666,
+    "condiciones": [
+     false,
+     false,
+     false,
+     true,
+     false
+    ]
+   }
+  }
+ },
+ "desde feb 2018": {
+  "aguantar_100": {
+   "ganancia": 26521.76458743612,
+   "peor_caida": 0.784616665089035
+  },
+  "reglas": {
+   "T1 cruce de medias": {
+    "ganancia": 5365.379840758806,
+    "operaciones": 35,
+    "aciertos": 13,
+    "por_moneda": {
+     "BTC": 2077.7207499995907,
+     "ETH": 3287.659090759211
+    },
+    "stops": 13,
+    "peor_operacion": -78.26321929223978,
+    "peor_operacion_vs_riesgo": 1.0000000000000007,
+    "comisiones": 36.96279976633772,
+    "peor_caida": 0.19788499713244245,
+    "invertido_medio": 710.0779352443514,
+    "invertido_max": 8017.319230203325,
+    "mitades": [
+     4461.73610768811,
+     903.6437330706958
+    ],
+    "corte": "2022-07-16",
+    "aguantar_igual": 599.1900149547627,
+    "aguantar_igual_caida": 0.10807237498598732,
+    "azar_superadas": 0.979,
+    "azar_mediana": 1156.6987126701945,
+    "azar_98": 5521.734395311241,
+    "dias_media": 84.94285714285714,
+    "dias_media_azar": 49.67008571428571,
+    "condiciones": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "T2 ruptura": {
+    "ganancia": 2987.385107574837,
+    "operaciones": 57,
+    "aciertos": 30,
+    "por_moneda": {
+     "BTC": 1348.6090929216605,
+     "ETH": 1638.7760146531696
+    },
+    "stops": 4,
+    "peor_operacion": -64.96230953171433,
+    "peor_operacion_vs_riesgo": 1.0000000000000002,
+    "comisiones": 47.2510656419225,
+    "peor_caida": 0.03289580463579589,
+    "invertido_medio": 319.53482273545245,
+    "invertido_max": 2122.5418787738163,
+    "mitades": [
+     2122.4610794607233,
+     864.9240281141138
+    ],
+    "corte": "2022-07-16",
+    "aguantar_igual": 269.6352973530116,
+    "aguantar_igual_caida": 0.05298048613414574,
+    "azar_superadas": 1.0,
+    "azar_mediana": 845.5658036541505,
+    "azar_98": 2374.164884889474,
+    "dias_media": 37.35087719298246,
+    "dias_media_azar": 26.895298245614036,
+    "condiciones": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "T3 impulso": {
+    "ganancia": 3355.6053236123716,
+    "operaciones": 46,
+    "aciertos": 16,
+    "por_moneda": {
+     "BTC": 1798.0393269514445,
+     "ETH": 1557.5659966609228
+    },
+    "stops": 13,
+    "peor_operacion": -68.1346160485286,
+    "peor_operacion_vs_riesgo": 1.0000000000000002,
+    "comisiones": 39.705903720523025,
+    "peor_caida": 0.14403624339612497,
+    "invertido_medio": 554.5393127434755,
+    "invertido_max": 4903.198021183109,
+    "mitades": [
+     2816.87642475497,
+     538.7288988574019
+    ],
+    "corte": "2022-07-16",
+    "aguantar_igual": 467.9407746720435,
+    "aguantar_igual_caida": 0.08725147024554591,
+    "azar_superadas": 0.976,
+    "azar_mediana": 1183.9183494781898,
+    "azar_98": 3447.0540064830075,
+    "dias_media": 61.391304347826086,
+    "dias_media_azar": 37.13769565217391,
+    "condiciones": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "R1 caída en tendencia alcista": {
+    "ganancia": 595.9452409437072,
+    "operaciones": 61,
+    "aciertos": 41,
+    "por_moneda": {
+     "BTC": 166.41008255575244,
+     "ETH": 429.53515838795687
+    },
+    "stops": 18,
+    "peor_operacion": -53.24595598464168,
+    "peor_operacion_vs_riesgo": 1.0000000000000007,
+    "comisiones": 62.1890438123555,
+    "peor_caida": 0.026461935747870036,
+    "invertido_medio": 39.96692752257345,
+    "invertido_max": 1162.1789519877584,
+    "mitades": [
+     313.393816772179,
+     282.5514241715282
+    ],
+    "corte": "2022-07-16",
+    "aguantar_igual": 33.72557111172003,
+    "aguantar_igual_caida": 0.007079823342282077,
+    "azar_superadas": 0.928,
+    "azar_mediana": 71.96856660333086,
+    "azar_98": 825.6983614137571,
+    "dias_media": 4.147540983606557,
+    "dias_media_azar": 5.071737704918033,
+    "condiciones": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ]
+   },
+   "R2 caída exagerada": {
+    "ganancia": -856.6750523213377,
+    "operaciones": 147,
+    "aciertos": 71,
+    "por_moneda": {
+     "BTC": -134.3260647992517,
+     "ETH": -722.3489875220856
+    },
+    "stops": 71,
+    "peor_operacion": -49.99999999999996,
+    "peor_operacion_vs_riesgo": 1.0000000000000002,
+    "comisiones": 134.87334620586753,
+    "peor_caida": 0.09811778469789356,
+    "invertido_medio": 156.2590820056126,
+    "invertido_max": 1041.558238708789,
+    "mitades": [
+     -877.1735086510998,
+     20.49845632976212
+    ],
+    "corte": "2022-07-16",
+    "aguantar_igual": 131.85719064984187,
+    "aguantar_igual_caida": 0.02691454414879213,
+    "azar_superadas": 0.006,
+    "azar_mediana": 826.3065418358232,
+    "azar_98": 2620.7784725731685,
+    "dias_media": 7.340136054421769,
+    "dias_media_azar": 10.54529931972789,
+    "condiciones": [
+     false,
+     false,
+     false,
+     true,
+     false
+    ]
+   }
+  }
+ },
+ "aprobadas": [
+  "T2 ruptura"
+ ]
+}

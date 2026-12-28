@@ -7,8 +7,8 @@ Cuenta ficticia de 10.000 €, pérdida máxima prevista del 0,5 % por operació
 | Fase | Estado |
 |---|---|
 | 1. Datos | Aprobada |
-| 2. Ideas | Propuesta, pendiente del OK del usuario |
-| 3. Pruebas | Sin empezar |
+| 2. Ideas | Aprobada |
+| 3. Pruebas | Hecha: ninguna regla cumple las 5 condiciones |
 | 4. Juez | Sin empezar |
 
 ## Fase 1
@@ -48,3 +48,19 @@ Reglas fijadas en `fase2_reglas.py` antes de ver ningún resultado. Solo compran
 - Se compra cuando la condición pasa de no cumplirse a cumplirse. Tras un stop hay que esperar a que deje de cumplirse.
 - Una compra solo se descarta si el cierre de ese día no coincide, no se pudo comprobar o es imposible. Un máximo, mínimo o apertura dudoso no la impide.
 - Cada resultado se dará con todos los datos y empezando el 2018-02-01. Una regla que solo funcione con la racha dudosa inicial se rechaza.
+
+## Fase 3
+
+**Ninguna regla cumple las 5 condiciones.** Reglas, condiciones y motor se subieron en el commit `b44c13d`, antes de ejecutar. Detalle en `resultados.json` y `operaciones.csv`.
+
+| Regla | Ganancia | Peor caída | Operaciones | Azar, prueba original | Azar, duración igualada |
+|---|---|---|---|---|---|
+| T1 cruce de medias | +5.212 € | 19,8 % | 37 | 98,2 % / 97,9 % | 95,8 % / 96,8 % |
+| T2 ruptura | +2.987 € | 3,3 % | 57 | 99,8 % / 100 % | 96,1 % / 95,3 % |
+| T3 impulso | +3.356 € | 14,4 % | 46 | 97,8 % / 97,6 % | 72,8 % / 76,3 % |
+| R1 caída en tendencia alcista | +596 € | 2,6 % | 61 | 93,5 % / 92,8 % | 96,0 % / 96,0 % |
+| R2 caída exagerada | -993 € | 11,2 % | 150 | 0,5 % / 0,6 % | 0,7 % / 1,1 % |
+
+Ganancia, caída y operaciones: con todos los datos. Azar: todos los datos / desde febrero de 2018; hace falta un 98 %.
+
+`resultados.json` da T2 por aprobada, pero esa prueba no cumplía lo pedido. El usuario exigió que las compras al azar duraran un tiempo parecido al de la regla, y duraban 27 días frente a 37, porque los stops las cortaban más. `fase3_duracion.py` lo corrige (media de 10 tiradas de 1.000 pruebas) y T2 no llega al 98 %. En T1 y T3 el azar sigue durando algo menos que la regla, porque las compras más largas no caben sin solaparse.
