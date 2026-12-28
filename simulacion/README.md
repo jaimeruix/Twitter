@@ -2,12 +2,12 @@
 
 **Solo dinero ficticio.** Sin claves, sin cuentas y sin código que envíe órdenes.
 
-Cuenta ficticia de 10.000 €, pérdida máxima prevista del 0,5 % por operación, comisión del 0,1 % por lado. Es independiente de `engine/`.
+Cuenta ficticia de 10.000 €, pérdida máxima prevista del 0,5 % por operación (comisiones incluidas), comisión del 0,1 % por lado. Es independiente de `engine/`.
 
 | Fase | Estado |
 |---|---|
-| 1. Datos | Hecha, pendiente del OK del usuario |
-| 2. Ideas | Sin empezar |
+| 1. Datos | Aprobada |
+| 2. Ideas | Propuesta, pendiente del OK del usuario |
 | 3. Pruebas | Sin empezar |
 | 4. Juez | Sin empezar |
 
@@ -32,3 +32,19 @@ Datos del 2017-12-28 al 2026-12-27, 3.287 días por moneda. La serie principal e
 - Si el extremo semanal raro es de Kraken, no se sabe qué día fue y se bloquea la semana entera.
 - "Sin contrastar": Kraken tardó más de 10 minutos en operar tras medianoche.
 - El resultado de cada día está en `datos/BTC_revision.csv` y `datos/ETH_revision.csv`. Los precios originales no se retocan.
+
+## Fase 2
+
+Reglas fijadas en `fase2_reglas.py` antes de ver ningún resultado. Solo compran, sin deuda, y solo usan precios de cierre.
+
+| Regla | Compra | Vende | Stop |
+|---|---|---|---|
+| T1 cruce de medias | Media de 20 días por encima de la de 100 | Media de 20 por debajo de la de 100 | 15 % |
+| T2 ruptura | Cierre por encima de los 55 cierres anteriores | Cierre por debajo de los 20 cierres anteriores | 15 % |
+| T3 impulso | Cierre más de un 10 % por encima del de hace 90 días | Cierre por debajo del de hace 90 días | 15 % |
+| R1 caída en tendencia alcista | Caída del 10 % o más en 5 días, por encima de la media de 200 | Cierre por encima de la media de 10, o 10 días | 10 % |
+| R2 caída exagerada | Cierre por debajo de la media de 20 menos 2 desviaciones | Cierre en la media de 20 o por encima, o 20 días | 10 % |
+
+- Se compra cuando la condición pasa de no cumplirse a cumplirse. Tras un stop hay que esperar a que deje de cumplirse.
+- Una compra solo se descarta si el cierre de ese día no coincide, no se pudo comprobar o es imposible. Un máximo, mínimo o apertura dudoso no la impide.
+- Cada resultado se dará con todos los datos y empezando el 2018-02-01. Una regla que solo funcione con la racha dudosa inicial se rechaza.
