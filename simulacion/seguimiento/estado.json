@@ -1,10 +1,14 @@
 {
- "ultimo": "2026-12-27",
+ "ultimo": "2027-01-01",
  "velas": {
-  "BTC_kraken.csv": "7503b67bd185f5e33509f04abbb4fd21b4e13b8cfb049786b179c6cb0071d330",
-  "BTC_coinbase.csv": "7503b67bd185f5e33509f04abbb4fd21b4e13b8cfb049786b179c6cb0071d330",
-  "ETH_kraken.csv": "7503b67bd185f5e33509f04abbb4fd21b4e13b8cfb049786b179c6cb0071d330",
-  "ETH_coinbase.csv": "7503b67bd185f5e33509f04abbb4fd21b4e13b8cfb049786b179c6cb0071d330"
+  "BTC_kraken.csv": "7c0b930856ba40ccaf7418f8119b2bdc00ca81a0aeff486ac6183ac71c611397",
+  "BTC_coinbase.csv": "6c3e8e6b2f13d27b0d206d54dbe126446ac56e25d46b2cedb95733fbf22e2249",
+  "ETH_kraken.csv": "930b26d29e61e98b2f487ed4cde6f020d40fce6bc880c522a2c9901d3fbf6657",
+  "ETH_coinbase.csv": "92e17d5524ec7a714df6700b16ad94074975cdb9dce468d3ec1beb4a9b8cdc3a"
  },
- "cerradas": {}
+ "cerradas": {
+  "T1 cruce de medias": [],
+  "T2 ruptura": [],
+  "R1 caída en tendencia alcista": []
+ }
 }
